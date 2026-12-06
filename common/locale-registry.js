@@ -10,6 +10,7 @@
 // code=UI code + locale file name · apiTag=tag sent upstream ·
 // htmlLang=<html lang> · status=full|beta
 export const LOCALES = [
+    { code: 'fa', nativeName: 'فارسی', flag: 'ir', apiTag: 'fa', htmlLang: 'fa-IR', status: 'beta' },
     { code: 'en', nativeName: 'English', flag: 'us', apiTag: 'en', htmlLang: 'en', status: 'full' },
     { code: 'zh', nativeName: '简体中文', flag: 'cn', apiTag: 'zh-CN', htmlLang: 'zh-CN', status: 'full' },
     { code: 'zh-TW', nativeName: '繁體中文', flag: 'tw', apiTag: 'zh-CN', htmlLang: 'zh-TW', status: 'full' }, // Upstream APIs do not support zh-TW, so apiTag aliases to zh-CN

@@ -116,6 +116,8 @@ function updateMeta() {
   // htmlLang is the precise tag: zh declares zh-CN so Han glyph fallback stays
   // Simplified on ja / zh-TW systems.
   document.documentElement.lang = toHtmlLang(activeLocale);
+  // Experimental Persian RTL; other locale layouts stay LTR.
+  document.documentElement.dir = activeLocale === 'fa' ? 'rtl' : 'ltr';
 
   document.title = i18n.global.t('page.title');
 

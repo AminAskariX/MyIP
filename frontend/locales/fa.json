@@ -1,0 +1,2516 @@
+{
+  "user": {
+    "SignIn": "ورود",
+    "SignInWithGoogle": "ورود با گوگل",
+    "SignInWithGithub": "ورود با GitHub",
+    "SignOut": "خروج",
+    "SignInToView": "برای مشاهده وارد شوید",
+    "SignInToUse": "برای استفاده وارد شوید",
+    "InvalidUserToken": "توکن کاربر نامعتبر است",
+    "QuotaExceeded": "سهمیه رایگان این ماه تمام شده است و ماه آینده خودکار بازنشانی می‌شود.",
+    "QuotaSponsorCta": "حمایت از پروژه",
+    "ViewUsage": "مشاهده مصرف",
+    "Usage": {
+      "Title": "",
+      "Note": "",
+      "IpinfoFeature": "",
+      "PercentUsed": "{percent}٪ مصرف‌شده",
+      "SponsorNote": "",
+      "DailyTitle": "سقف ۲۴ ساعته",
+      "MonthlyTitle": "سهمیه ماهانه",
+      "AvailableAgainAt": "دسترسی مجدد در {time}"
+    },
+    "MyAchievements": "دستاوردهای من",
+    "Fields": {
+      "User": "",
+      "CreatedAt": "",
+      "LastLogin": "",
+      "Level": "",
+      "Fetching": "",
+      "SignInMethods": ""
+    },
+    "Level": {
+      "Standard": "",
+      "Premium": "",
+      "Owner": "",
+      "Developer": "",
+      "HonoraryMember": ""
+    },
+    "Benefits": {
+      "Title": "",
+      "Benefit": "",
+      "Intro": "",
+      "Current": "",
+      "Groups": {
+        "Basic": "",
+        "IpChecking": ""
+      },
+      "Tiers": {
+        "Visitor": {
+          "Name": "",
+          "IpLookup": "",
+          "Connectivity": "",
+          "LeakTests": "",
+          "SpeedTest": "",
+          "Tools": "",
+          "OpenSource": ""
+        },
+        "SignedIn": {
+          "Name": "",
+          "IncludesVisitor": "",
+          "Achievements": "",
+          "AccountSync": "",
+          "AdvancedIp": "",
+          "InvisibilityTest": "",
+          "DnsLeakTest": "",
+          "PersonaCheck": "",
+          "IPilot": "",
+          "MonthlyQuota": ""
+        },
+        "Sponsor": {
+          "Name": "",
+          "IncludesSignedIn": "",
+          "HigherQuota": "",
+          "DailyLimit": "",
+          "SupportProject": ""
+        }
+      }
+    },
+    "Achievements": {
+      "Title": "",
+      "Note": "",
+      "Get": "",
+      "GetCount": "",
+      "NotGet": "",
+      "NotGetCount": "",
+      "FooterNote": "",
+      "Congrats": "",
+      "CongratsMessage": "",
+      "NewAchievementIs": "",
+      "Type": {
+        "IAmHuman": {
+          "Title": "",
+          "Meet": ""
+        },
+        "BarelyEnough": {
+          "Title": "",
+          "Meet": ""
+        },
+        "RapidPace": {
+          "Title": "",
+          "Meet": ""
+        },
+        "TorrentFlow": {
+          "Title": "",
+          "Meet": ""
+        },
+        "SteadyGoing": {
+          "Title": "",
+          "Meet": ""
+        },
+        "TooFastTooSimple": {
+          "Title": "",
+          "Meet": ""
+        },
+        "SwiftAscent": {
+          "Title": "",
+          "Meet": ""
+        },
+        "SurfaceCheck": {
+          "Title": "",
+          "Meet": ""
+        },
+        "HalfwayThere": {
+          "Title": "",
+          "Meet": ""
+        },
+        "FullySecured": {
+          "Title": "",
+          "Meet": ""
+        },
+        "JustInCase": {
+          "Title": "",
+          "Meet": ""
+        },
+        "HiddenWell": {
+          "Title": "",
+          "Meet": ""
+        },
+        "SlipUp": {
+          "Title": "",
+          "Meet": ""
+        },
+        "CleverTrickery": {
+          "Title": "",
+          "Meet": ""
+        },
+        "EnergySaver": {
+          "Title": "",
+          "Meet": ""
+        },
+        "ResourceHog": {
+          "Title": "",
+          "Meet": ""
+        },
+        "MakingBigNews": {
+          "Title": "",
+          "Meet": ""
+        },
+        "GenerousDonor": {
+          "Title": "",
+          "Meet": ""
+        },
+        "ItIsOpen": {
+          "Title": "",
+          "Meet": ""
+        },
+        "CuriousCat": {
+          "Title": "",
+          "Meet": ""
+        },
+        "CrossingTheWall": {
+          "Title": "",
+          "Meet": ""
+        },
+        "GlobeTrotter": {
+          "Title": "",
+          "Meet": ""
+        },
+        "HelloWorld": {
+          "Title": "",
+          "Meet": ""
+        },
+        "AddSweetAdd": {
+          "Title": "",
+          "Meet": ""
+        },
+        "PrettyDirty": {
+          "Title": "",
+          "Meet": ""
+        },
+        "SqueakyClean": {
+          "Title": "",
+          "Meet": ""
+        },
+        "WalkWithPenguins": {
+          "Title": "",
+          "Meet": ""
+        }
+      }
+    }
+  },
+  "nav": {
+    "id": "",
+    "Navigation": "ناوبری",
+    "Home": "خانه",
+    "IPInfo": "اطلاعات IP",
+    "Connectivity": "دسترسی شبکه",
+    "ServiceStatus": "وضعیت سرویس‌ها",
+    "WebRTC": "آزمون نشت WebRTC",
+    "DNSLeakTest": "آزمون نشت DNS",
+    "SpeedTest": "تست سرعت",
+    "AdvancedTools": "ابزارهای پیشرفته",
+    "SearchDocs": "جست‌وجو در مستندات…",
+    "DocsToolConfirm": "نتایج آزمون فعلی را به اشتراک می‌گذارید؟",
+    "DocsToolSummary": "خواندن نتایج همین صفحه",
+    "DocsToolRunConfirm": "آزمون‌های این صفحه اجرا شوند؟",
+    "DocsToolRunSummary": "آزمون‌های شبکه اجرا شدند",
+    "AskIPilot": "پرسش از IPilot",
+    "OpenDocs": "باز کردن مستندات",
+    "DocsGreetingTitle": "چطور می‌توانم کمک کنم؟",
+    "DocsGreetingSubtitle": "درباره ابزارهای MyIP، نتایج آزمون یا میزبانی شخصی بپرسید.",
+    "DocsQuestions": [
+      "آیا VPN من IP واقعی‌ام را آشکار می‌کند؟",
+      "چرا موقعیت IP من اشتباه است؟",
+      "نتایج آزمون WebRTC و نشت DNS را مقایسه کن و پیشنهاد بده.",
+      "چطور نتایج MTR را بخوانم؟",
+      "چطور MyIP را روی سرور خودم نصب کنم؟",
+      "می‌خواهم از پروژه MyIP حمایت کنم."
+    ],
+    "pulse": {
+      "title": "",
+      "tooltip": "",
+      "others": "",
+      "shareStatus": "",
+      "liveMap": "",
+      "noVisitors": "",
+      "quiet": "",
+      "loadError": "",
+      "share": "",
+      "latest": "",
+      "sent": "",
+      "alreadySent": "",
+      "rateLimited": "",
+      "limitedTitle": "",
+      "outages": {
+        "title": "",
+        "outage": "",
+        "anomaly": "",
+        "hijack": "",
+        "ongoing": "",
+        "ended": "",
+        "started": "",
+        "lasted": "",
+        "quiet": "",
+        "loadMore": "",
+        "hijackStory": "",
+        "hijackVictims": "",
+        "hijackPrefixesMore": "",
+        "hijackPeers": "",
+        "listSeparator": "",
+        "servicesOk": "",
+        "servicesIssues": "",
+        "multiCountry": "",
+        "cause": {
+          "GOVERNMENT_DIRECTED": "",
+          "POWER_OUTAGE": "",
+          "CABLE_CUT": "",
+          "TECHNICAL_PROBLEM": "",
+          "MECHANICAL": "",
+          "UNKNOWN": "",
+          "WEATHER": "",
+          "FIRE": "",
+          "CYBERATTACK": "",
+          "NATURAL_DISASTER": "",
+          "MAINTENANCE": "",
+          "MILITARY_ACTION": ""
+        },
+        "level": {
+          "NATIONWIDE": "",
+          "REGIONAL": "",
+          "NETWORK": "",
+          "PLATFORM": ""
+        }
+      },
+      "statuses": {
+        "fast": "",
+        "ok": "",
+        "slow": "",
+        "flaky": "",
+        "blocked": "",
+        "good": "",
+        "bad": "",
+        "passing": "",
+        "lag": "",
+        "newip": "",
+        "vpn": "",
+        "night": "",
+        "vibing": "",
+        "fixing": "",
+        "tuning": "",
+        "prgday": "",
+        "internetday": "",
+        "halloween": "",
+        "diwali": "",
+        "christmas": "",
+        "newyear": "",
+        "privacyday": "",
+        "lunar": "",
+        "valentine": "",
+        "jobs": "",
+        "eid": "",
+        "aprilfools": "",
+        "earthday": "",
+        "turing": "",
+        "emojiday": "",
+        "birthday": "",
+        "adaday": "",
+        "dayofdead": "",
+        "thanksgiving": "",
+        "piday": "",
+        "holi": "",
+        "shannon": "",
+        "wtisd": "",
+        "ipv6day": "",
+        "sysadmin": "",
+        "linux": "",
+        "tomatina": ""
+      },
+      "festivalDesc": {
+        "prgday": "",
+        "internetday": "",
+        "halloween": "",
+        "diwali": "",
+        "christmas": "",
+        "newyear": "",
+        "privacyday": "",
+        "lunar": "",
+        "valentine": "",
+        "jobs": "",
+        "eid": "",
+        "aprilfools": "",
+        "earthday": "",
+        "turing": "",
+        "emojiday": "",
+        "birthday": "",
+        "adaday": "",
+        "dayofdead": "",
+        "thanksgiving": "",
+        "piday": "",
+        "holi": "",
+        "shannon": "",
+        "wtisd": "",
+        "ipv6day": "",
+        "sysadmin": "",
+        "linux": "",
+        "tomatina": ""
+      }
+    },
+    "preferences": {
+      "title": "تنظیمات",
+      "preferenceTips": "تنظیمات در مرورگر ذخیره می‌شوند. برخی گزینه‌ها پس از بارگذاری دوباره صفحه اعمال می‌شوند.",
+      "colorScheme": "پوسته",
+      "systemAuto": "خودکار",
+      "colorLight": "روشن",
+      "colorDark": "تیره",
+      "ipSourcesToCheck": "تعداد سرورهای بررسی IP",
+      "ipSourcesToCheckTips": "تعداد سرورهای بررسی IP را انتخاب کنید. سرورهای بیشتر ممکن است زمان آزمون را افزایش دهند.",
+      "appSettings": "تنظیمات برنامه",
+      "autoRun": "اجرای خودکار",
+      "autoRunTips": "اطلاعات IP هنگام باز شدن صفحه بررسی می‌شود. ابزارهای دیگر را برای اجرای خودکار انتخاب کنید.",
+      "simpleMode": "حالت ساده",
+      "simpleModeTips": "توضیحات هر ابزار را پنهان کنید؛ مناسب کاربران آشنا با برنامه.",
+      "sync": "همگام‌سازی تنظیمات",
+      "syncEnable": "فعال‌سازی",
+      "syncPreferences": "تنظیمات",
+      "syncConnectivity": "فهرست آزمون‌های دسترسی",
+      "syncChecklist": "پیشرفت چک‌لیست امنیت",
+      "syncSpeedtest": "گزینه‌های تست سرعت",
+      "syncNever": "IPها، تاریخچه جست‌وجو، گزارش‌های ذخیره‌شده و نتایج آزمون همگام نمی‌شوند و فقط در همین مرورگر می‌مانند.",
+      "syncTips": "با فعال کردن همگام‌سازی، مشخص کنید چه مواردی در دستگاه‌های دارای حساب شما در دسترس باشند. خروج از حساب، آن‌ها را تا ورود مجدد از این دستگاه حذف می‌کند.",
+      "syncSignedOut": "برای همگام‌سازی با حساب خود وارد شوید.",
+      "syncSynced": "با حساب شما همگام شد.",
+      "syncReload": "همگام‌سازی در این صفحه متوقف شده است؛ صفحه را دوباره بارگذاری کنید.",
+      "syncSaveFailed": "ذخیره تنظیم همگام‌سازی ناموفق بود. دوباره تلاش کنید.",
+      "syncFailed": "آخرین همگام‌سازی ناموفق بود؛ با تغییر یا بازدید بعدی دوباره تلاش می‌شود.",
+      "syncPartial": "بخشی از داده‌ها در حساب ذخیره نشد و فقط روی همین دستگاه باقی می‌ماند.",
+      "syncStatusSynced": "همگام‌شده",
+      "syncStatusPaused": "متوقف",
+      "syncStatusFailed": "همگام نشده",
+      "syncStatusPartial": "همگام‌سازی ناقص",
+      "connectivity": {
+        "defaultList": "فهرست پیش‌فرض",
+        "defaultListTips": "فهرستی که هنگام بارگذاری صفحه باز می‌شود.",
+        "multipleTests": "آزمون چندباره",
+        "multipleTestsTips": "چند آزمون انجام می‌شود و کمترین تأخیر نمایش داده می‌شود.",
+        "discardFirstResult": "نادیده گرفتن نتیجه اول",
+        "discardFirstResultTips": "ابتدا درخواست گرم‌کننده بدون زمان‌گیری ارسال می‌شود تا زمان DNS و برقراری اتصال در تأخیر گزارش‌شده لحاظ نشود.",
+        "notifications": "اعلان‌های بازشو",
+        "notificationsTips": "نتیجه آزمون اولیه به شکل اعلان بازشو نمایش داده می‌شود.",
+        "titleOpensSite": "باز کردن وب‌سایت با عنوان کارت",
+        "titleOpensSiteTips": "عنوان کارت، سایت را در زبانه جدید باز می‌کند؛ با غیرفعال‌سازی، عنوان فقط متن است."
+      },
+      "snapshots": "تاریخچه گزارش‌ها",
+      "snapshotsAuto": "ثبت خودکار",
+      "snapshotsAutoSmart": "هوشمند",
+      "snapshotsAutoEvery": "هر بازدید",
+      "snapshotsAutoOff": "خاموش",
+      "snapshotsAutoTips": "در حالت هوشمند، برنامه زمان ثبت گزارش را تعیین می‌کند. در حالت خاموش، گزارش‌ها فقط دستی ذخیره می‌شوند.",
+      "snapshotsLabelCard": "کارت IP برای نام‌گذاری خودکار گزارش‌ها",
+      "snapshotsLabelCardName": "کارت IP شماره {index}",
+      "snapshotsLabelCardTips": "گزارش با کشور و IP این کارت نام‌گذاری می‌شود؛ اگر IP معتبر ندارد، اولین کارت دارای IP استفاده می‌شود.",
+      "snapshotsNotify": "اعلان تغییرات",
+      "snapshotsNotifyTips": "در صورت تفاوت قابل‌توجه داده‌های مشترک با گزارش قبلی، اعلان نمایش داده می‌شود.",
+      "snapshotsKeepLast": "تعداد گزارش‌ها",
+      "snapshotsCountOption": "{n} گزارش آخر",
+      "snapshotsKeepLastTips": "گزارش‌های قدیمی‌تر از این تعداد حذف می‌شوند. گزارش‌های سنجاق‌شده حذف نمی‌شوند و در شمارش نیستند.",
+      "ipDB": "پایگاه اطلاعات موقعیت IP",
+      "ipDBTips": "منبع پیش‌فرض موقعیت IP را انتخاب کنید. در صورت عدم دسترسی، منابع بعدی به ترتیب استفاده می‌شوند.",
+      "language": "زبان رابط",
+      "languageTips": "پس از بارگذاری مجدد صفحه اعمال می‌شود. ترجمه زبان‌های آزمایشی ممکن است کامل نباشد.",
+      "overriddenByLink": "برای این بازدید با پارامتر {param} تعیین شده است."
+    },
+    "DocsPrompt": "پرسش خود را بنویسید…",
+    "DocsSignInTitle": "ورود لازم است",
+    "DocsSignInMessage": "برای پرسش از IPilot وارد شوید."
+  },
+  "securitychecklist": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "Progress": "",
+    "Item": "",
+    "Items": "",
+    "Priority": "",
+    "Ignore": "",
+    "alert-total": "",
+    "alert-checked": "",
+    "alert-ignored": "",
+    "alert-unchecked": "",
+    "Checked": "",
+    "Ignored": "",
+    "Unchecked": "",
+    "Basic": "",
+    "Optional": "",
+    "Essential": "",
+    "Advanced": "",
+    "Reset": "",
+    "ShowAll": "",
+    "ShowUnchecked": "",
+    "ShowIgnored": "",
+    "ShowChecked": ""
+  },
+  "curl": {
+    "Title": "رابط خط فرمان",
+    "Note1": "از ترمینال استفاده می‌کنید؟",
+    "Note2_1": "می‌توانید با دستور",
+    "Note2_2": "IP دستگاه را در ترمینال دریافت کنید.",
+    "Note3": "یک مسیر اختیاری برای دریافت اطلاعات موقعیت تقریبی IP است.",
+    "getIPv4": "دریافت IPv4 دستگاه",
+    "getIPv6": "دریافت IPv6 دستگاه",
+    "get6and4": "دریافت IP خروجی ترجیحی شبکه دستگاه"
+  },
+  "browserinfo": {
+    "Title": "اطلاعات مرورگر",
+    "Note": "",
+    "Note2": "",
+    "browser": {
+      "Infos": "اطلاعات مرورگر",
+      "browserName": "نام مرورگر",
+      "engineName": "موتور مرورگر",
+      "osName": "سیستم‌عامل",
+      "deviceVendor": "سازنده",
+      "cpuArchitecture": "معماری CPU",
+      "gpu": "",
+      "cpuCores": "هسته‌های CPU",
+      "languages": "زبان‌ها",
+      "timezone": "منطقه زمانی",
+      "display": "نمایشگر",
+      "connection": "اتصال",
+      "touchPoints": "",
+      "doNotTrack": "",
+      "doNotTrackOn": "",
+      "doNotTrackOff": "",
+      "doNotTrackUnset": "",
+      "pdfViewer": "",
+      "pdfViewerYes": "",
+      "pdfViewerNo": "",
+      "cookieEnabled": "",
+      "cookieEnabledTrue": "",
+      "cookieEnabledFalse": ""
+    },
+    "fingerprint": {
+      "Infos": "اطلاعات اثرانگشت",
+      "fingerprint": "کد اثرانگشت",
+      "changeOption": "",
+      "browserTips": ""
+    },
+    "options": {
+      "audio": "",
+      "canvas": "",
+      "fonts": "",
+      "hardware": "",
+      "locales": "",
+      "permissions": "",
+      "plugins": "",
+      "screen": "",
+      "system": "",
+      "webgl": "",
+      "math": "",
+      "intl": "",
+      "mediaDevices": "",
+      "speech": "",
+      "mathml": "",
+      "webrtc": ""
+    },
+    "components": {
+      "title": "",
+      "note": ""
+    },
+    "calError": "محاسبه اطلاعات مرورگر ناموفق بود. صفحه را دوباره بارگذاری کنید.",
+    "calculating": "در حال محاسبه…"
+  },
+  "censorshipcheck": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "Placeholder": "",
+    "Country": "",
+    "Status": "",
+    "City": "",
+    "Network": "",
+    "invalidURL": "",
+    "fetchError": "",
+    "HistoryTitle": "",
+    "SummaryFlagged": "",
+    "SummaryClean": "",
+    "SummarySparseFlagged": "",
+    "SummarySparseClean": "",
+    "NoData": "",
+    "OoniError": "",
+    "TierConfirmed": "",
+    "TierLikely": "",
+    "TierSigns": "",
+    "Measurements": "",
+    "AnomalyShare": "",
+    "MethodDns": "",
+    "MethodTcpIp": "",
+    "MethodHttpFailure": "",
+    "MethodHttpDiff": "",
+    "RealtimeTitle": "",
+    "ResultsHint": "",
+    "SectionFlagged": "",
+    "PresetHighRisk": "",
+    "PresetOpen": "",
+    "RunVerify": "",
+    "RealtimeNote": "",
+    "RealtimeFooterNote": ""
+  },
+  "invisibilitytest": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "fetchError": "",
+    "scriptLoadError": "",
+    "yourIP": "",
+    "proxyScore": "",
+    "VPNScore": "",
+    "isProxy": "",
+    "notProxy": "",
+    "isVPN": "",
+    "notVPN": "",
+    "itemName": "",
+    "itemProxyResult": "",
+    "itemComment": "",
+    "agreement": "",
+    "blocklist": {
+      "proxy": {
+        "title": "",
+        "positive": "",
+        "negative": ""
+      },
+      "vpn": {
+        "title": "",
+        "positive": "",
+        "negative": ""
+      },
+      "vpnExitNode": {
+        "title": "",
+        "positive": "",
+        "negative": ""
+      }
+    },
+    "tor": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "headers": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "datacenter": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "tcp": {
+      "title": "",
+      "positive": "",
+      "computer": "",
+      "server": "",
+      "negative": ""
+    },
+    "timezone": {
+      "title": "",
+      "positive": "",
+      "computer": "",
+      "server": "",
+      "negative": ""
+    },
+    "net": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "webrtc": {
+      "title": "",
+      "positive": "",
+      "ipsAre": "",
+      "negative": ""
+    },
+    "flow": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "latencyVSWS": {
+      "title": "",
+      "positive": "",
+      "fromTCP": "",
+      "fromWS": "",
+      "negative": ""
+    },
+    "latencyVSPing": {
+      "title": "",
+      "positive": "",
+      "fromTCP": "",
+      "fromPing": "",
+      "negative": ""
+    },
+    "tlsRtt": {
+      "title": "",
+      "positive": "",
+      "fromTCP": "",
+      "fromTLS": "",
+      "negative": ""
+    },
+    "highlatency": {
+      "title": "",
+      "positive": "",
+      "negative": ""
+    },
+    "proxyAi": {
+      "title": "",
+      "positive": "",
+      "score": "",
+      "negative": ""
+    }
+  },
+  "personacheck": {
+    "Title": "",
+    "Note": "",
+    "NoteVs": "",
+    "Note2": "",
+    "axis": {
+      "match": "",
+      "coherence": "",
+      "leak": ""
+    },
+    "zone": {
+      "expected": "",
+      "optional": "",
+      "run": ""
+    },
+    "selectCountry": "",
+    "noCountryMatch": "",
+    "noProfile": "",
+    "languageSingle": "",
+    "languageMulti": "",
+    "timezoneMulti": "",
+    "hourCycle": {
+      "h11": "",
+      "h12": "",
+      "h23": "",
+      "h24": ""
+    },
+    "profile": {
+      "timezone": ""
+    },
+    "runCompare": "",
+    "runError": "",
+    "source": {
+      "ipinfo": "",
+      "webrtc": "",
+      "dnsleak": ""
+    },
+    "report": {
+      "grade": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "unknown": ""
+      },
+      "gradeNote": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "unknown": ""
+      },
+      "counts": {
+        "leak": "",
+        "warning": "",
+        "match": "",
+        "unknown": "",
+        "notApplicable": ""
+      },
+      "nothingActionable": "",
+      "howToFix": "",
+      "verdict": {
+        "match": "",
+        "mismatch": "",
+        "leak": "",
+        "unnatural": "",
+        "unknown": "",
+        "not-applicable": ""
+      },
+      "visibility": {
+        "public": "",
+        "probed": "",
+        "risk-engine": ""
+      },
+      "profileTitle": "",
+      "state": {
+        "match": "",
+        "mismatch": "",
+        "unnatural": "",
+        "leak": "",
+        "unknown": "",
+        "not-applicable": ""
+      }
+    },
+    "detail": {
+      "expected": "",
+      "actual": "",
+      "disputed": "",
+      "v4": "",
+      "v6": "",
+      "candidateCount": "",
+      "matching": "",
+      "ipType": "",
+      "expectedOffset": "",
+      "actualOffset": "",
+      "sameOffset": "",
+      "primary": "",
+      "primaryExpected": "",
+      "demoted": "",
+      "timeZone": "",
+      "reportedOffset": "",
+      "zoneOffset": "",
+      "samples": "",
+      "expectedScripts": "",
+      "installedScripts": "",
+      "expectedLanguages": "",
+      "voiceLanguages": "",
+      "voiceCount": "",
+      "expectedLayout": "",
+      "actualLayout": "",
+      "headerPrimary": "",
+      "scriptPrimary": "",
+      "headerLanguages": "",
+      "ipZone": "",
+      "browserZone": "",
+      "ipOffset": "",
+      "browserOffset": "",
+      "colo": "",
+      "gpsTimezone": "",
+      "accuracyMetres": "",
+      "cardIssuer": "",
+      "cardNetwork": "",
+      "cardTier": "",
+      "cardType": ""
+    },
+    "checks": {
+      "ip-country": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "webrtc-leak": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "dns-resolver-country": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "asn-type": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "timezone-vs-persona": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "language-match": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "script-fonts": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "speech-voices": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "keyboard-layout": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "edge-geo-consensus": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "accept-language-header": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "ip-timezone-vs-browser": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "gps-location": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "payment-region": {
+        "title": "",
+        "fix": "",
+        "what": ""
+      },
+      "intl-number-format": {
+        "title": "",
+        "what": "",
+        "fix": ""
+      },
+      "intl-date-format": {
+        "title": "",
+        "what": "",
+        "fix": ""
+      },
+      "intl-hour-cycle": {
+        "title": "",
+        "what": "",
+        "fix": ""
+      },
+      "timezone-authenticity": {
+        "title": "",
+        "what": "",
+        "fix": ""
+      }
+    },
+    "reason": {
+      "no-marker-script": "",
+      "bin-lookup-failed": "",
+      "bin-not-recognized": "",
+      "font-probe-unavailable": "",
+      "no-voice-packs": "",
+      "keyboard-api-unavailable": "",
+      "no-layout-expectation": "",
+      "no-persona-languages": "",
+      "geolocation-unsupported": "",
+      "ip-no-country": "",
+      "ip-no-type": "",
+      "ip-no-timezone": "",
+      "webrtc-no-candidates": "",
+      "dns-no-country": ""
+    },
+    "optional": {
+      "gpsNote": "",
+      "gpsButton": "",
+      "gpsGranted": "",
+      "gpsFailed": {
+        "denied": "",
+        "timeout": "",
+        "unavailable": "",
+        "unsupported": ""
+      },
+      "cardNote": "",
+      "cardError": "",
+      "cardReady": ""
+    },
+    "dependencies": {
+      "note": "",
+      "runButton": "",
+      "runButtonRunning": "",
+      "measured": "",
+      "allReady": ""
+    },
+    "step": {
+      "country": "",
+      "language": "",
+      "location": "",
+      "card": "",
+      "awaitingCountry": "",
+      "otherTests": ""
+    },
+    "emptyHint": "",
+    "readyHint": "",
+    "value": {
+      "yes": "",
+      "no": ""
+    }
+  },
+  "ipblocklist": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "SelectIPLabel": "",
+    "EnterIPLabel": "",
+    "UseStored": "",
+    "SelectIP": "",
+    "EnterIPPlaceholder": "",
+    "InvalidIP": "",
+    "Checking": "",
+    "FetchError": "",
+    "CheckedAt": "",
+    "verdict": {
+      "abuse": "",
+      "anonymity": "",
+      "notice": "",
+      "clean": ""
+    },
+    "count": {
+      "abuse": "",
+      "anonymity": "",
+      "notice": "",
+      "clean": "",
+      "error": ""
+    },
+    "SomeFailed": "",
+    "part": {
+      "dnsbl": {
+        "title": "",
+        "desc": ""
+      },
+      "static": {
+        "title": "",
+        "desc": ""
+      }
+    },
+    "NoHits": "",
+    "ShowRest": "",
+    "HideRest": "",
+    "CheckFailed": "",
+    "LastSeen": "",
+    "RequestRemoval": "",
+    "category": {
+      "spam": "",
+      "abuse": "",
+      "proxy": "",
+      "vpn": "",
+      "relay": "",
+      "tor": "",
+      "scanner": "",
+      "backscatter": "",
+      "mixed": ""
+    },
+    "reason": {
+      "socksProxy": "",
+      "httpProxy": "",
+      "proxyChain": "",
+      "webProxy": "",
+      "wingateProxy": "",
+      "openProxy": "",
+      "torExit": "",
+      "exploited": "",
+      "compromisedHost": "",
+      "compromisedRouter": "",
+      "botnet": "",
+      "worm": "",
+      "ircDrone": "",
+      "ddosDrone": "",
+      "bottler": "",
+      "spambot": "",
+      "bruteForce": "",
+      "spamSource": "",
+      "spamtrap": "",
+      "badReputation": "",
+      "hijackedNetwork": "",
+      "endUserRange": "",
+      "dynamicRange": "",
+      "noMailRange": "",
+      "missingPtr": "",
+      "poorReputation": "",
+      "mixedReputation": "",
+      "rangeListed": "",
+      "networkListed": "",
+      "unaccountableOperator": "",
+      "noMailService": "",
+      "unreliableAbuseDesk": "",
+      "reported1d": "",
+      "reported7d": "",
+      "reported30d": "",
+      "reported90d": "",
+      "feeds": "",
+      "testEntry": ""
+    },
+    "legend": {
+      "abuse": {
+        "label": "",
+        "desc": ""
+      },
+      "anonymity": {
+        "label": "",
+        "desc": ""
+      },
+      "notice": {
+        "label": "",
+        "desc": ""
+      },
+      "clean": {
+        "label": "",
+        "desc": ""
+      },
+      "error": {
+        "label": "",
+        "desc": ""
+      }
+    }
+  },
+  "adblocktest": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "Note3": "",
+    "Selected": "",
+    "SelectAll": "",
+    "Invert": "",
+    "Run": "",
+    "Rerun": "",
+    "Hint": "",
+    "Score": "",
+    "Progress": "",
+    "GroupCount": "",
+    "NothingOpen": "",
+    "NothingBlocked": "",
+    "Version": "",
+    "Limitation": "",
+    "count": {
+      "blocked": "",
+      "open": "",
+      "unknown": ""
+    },
+    "filter": {
+      "all": "",
+      "open": "",
+      "blocked": ""
+    },
+    "status": {
+      "blocked": "",
+      "open": "",
+      "unknown": "",
+      "pending": ""
+    },
+    "cosmeticStatus": {
+      "blocked": "",
+      "open": "",
+      "unknown": "",
+      "pending": ""
+    },
+    "cosmetic": {
+      "ad-container": "",
+      "adsense-slot": ""
+    },
+    "group": {
+      "ads": {
+        "title": "",
+        "desc": ""
+      },
+      "analytics": {
+        "title": "",
+        "desc": ""
+      },
+      "social": {
+        "title": "",
+        "desc": ""
+      },
+      "errors": {
+        "title": "",
+        "desc": ""
+      },
+      "oem": {
+        "title": "",
+        "desc": ""
+      },
+      "scripts": {
+        "title": "",
+        "desc": ""
+      },
+      "cosmetic": {
+        "title": "",
+        "desc": ""
+      }
+    },
+    "layer": {
+      "browser": "",
+      "network": "",
+      "none": ""
+    },
+    "report": {
+      "Category": "",
+      "Total": ""
+    }
+  },
+  "advancedtools": {
+    "Title": "ابزارهای پیشرفته",
+    "Note": "برای تحلیل دقیق‌تر و بهبود شناخت اتصال شبکه، از ابزارهای تکمیلی این بخش استفاده کنید.",
+    "category": {
+      "network": "عیب‌یابی شبکه",
+      "lookup": "جست‌وجو و محاسبه",
+      "deep": "بررسی‌های دقیق",
+      "reference": "مرجع"
+    },
+    "PingTestNote": "پینگ IP از نقاط مختلف جهان",
+    "MTRTestNote": "بررسی مسیر شبکه از نقاط مختلف جهان",
+    "DNSResolverNote": "بررسی هم‌زمان پاسخ چند منبع DNS",
+    "EnhancedDnsLeakTest": "بررسی دقیق حل‌کننده‌های DNS همراه با تحلیل ECS و DNSSEC",
+    "RuleTestNote": "بررسی تنظیم قواعد نرم‌افزار پراکسی",
+    "CensorshipCheck": "بررسی کشورهایی که وب‌سایت در آن‌ها مسدود است",
+    "ServiceStatus": "بررسی وضعیت جاری سرویس‌ها و ارتباط اختلال اخیر با مشکل اتصال شما",
+    "Whois": "جست‌وجوی اطلاعات ثبت دامنه، IP و ASN",
+    "AsnProfile": "نمایش نمایه کامل AS",
+    "InvisibilityTest": "بررسی نشانه‌های استفاده از پراکسی یا VPN",
+    "MacChecker": "جست‌وجوی اطلاعات MAC",
+    "IpCalculator": "محاسبه زیرشبکه و تبدیل قالب IP",
+    "BulkLookup": "بررسی گروهی IPها از گزارش‌های متنی",
+    "Snapshots": "مقایسه نتایج آزمون‌های ثبت‌شده",
+    "BrowserInfo": "بررسی اطلاعات و اثرانگشت مرورگر",
+    "AdblockTest": "بررسی موارد مسدودشده توسط مسدودکننده تبلیغات، فیلتر DNS یا VPN",
+    "SecurityChecklist": "راهنمای امنیت دیجیتال",
+    "PersonaCheck": "مقایسه مشخصات قابل مشاهده برای سایت‌ها با کشور انتخابی",
+    "IpBlocklist": "بررسی وجود IP در فهرست‌های مسدودسازی"
+  },
+  "macchecker": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "Placeholder": "",
+    "invalidMAC": "",
+    "fetchError": "",
+    "company": "",
+    "macPrefix": "",
+    "address": "",
+    "country": "",
+    "blockStart": "",
+    "blockEnd": "",
+    "blockSize": "",
+    "blockType": "",
+    "blockRange": "",
+    "isRand": "",
+    "isPrivate": "",
+    "isMulticast": "",
+    "isUnicast": "",
+    "isGlobal": "",
+    "isLocal": "",
+    "property": "",
+    "value": "",
+    "manufacturer": "",
+    "Examples": "",
+    "exampleFull": "",
+    "examplePrefix": "",
+    "exampleSubBlock": "",
+    "examplePrivate": "",
+    "exampleMulticast": "",
+    "exampleRandom": ""
+  },
+  "ipcalculator": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "Placeholder": "",
+    "Calculate": "",
+    "Examples": "",
+    "exampleObfuscated": "",
+    "exampleEui64": "",
+    "MyIPs": "",
+    "copy": "",
+    "copyAll": "",
+    "yes": "",
+    "no": "",
+    "kind": {
+      "ipv4": "",
+      "ipv4Cidr": "",
+      "ipv6": "",
+      "ipv6Cidr": "",
+      "integer": "",
+      "hex": "",
+      "range": "",
+      "cidrList": ""
+    },
+    "scope": {
+      "global": "",
+      "private": "",
+      "shared": "",
+      "loopback": "",
+      "linkLocal": "",
+      "multicast": "",
+      "documentation": "",
+      "reserved": "",
+      "unspecified": "",
+      "broadcast": ""
+    },
+    "invalid": {
+      "empty": "",
+      "listNoValid": "",
+      "cidrPrefix": "",
+      "cidrAddress": "",
+      "ipv6Syntax": "",
+      "hexTooLarge": "",
+      "integerTooLarge": "",
+      "badOctal": "",
+      "range": "",
+      "unrecognized": ""
+    },
+    "section": {
+      "Network": "",
+      "Representations": "",
+      "Obfuscated": "",
+      "AsIPv6": "",
+      "Split": "",
+      "Address": "",
+      "Type": "",
+      "InterfaceId": "",
+      "Prefix": "",
+      "Range": "",
+      "Cidrs": "",
+      "IPv4Blocks": "",
+      "IPv6Blocks": ""
+    },
+    "network": "",
+    "broadcast": "",
+    "netmask": "",
+    "wildcard": "",
+    "firstHost": "",
+    "lastHost": "",
+    "firstAddress": "",
+    "lastAddress": "",
+    "usable": "",
+    "total": "",
+    "ptr": "",
+    "ptrZone": "",
+    "class": "",
+    "rfc3021Note": "",
+    "networkBits": "",
+    "hostBits": "",
+    "prefixLength": "",
+    "decimal": "",
+    "hex": "",
+    "octal": "",
+    "binary": "",
+    "obfuscatedNote": "",
+    "dottedHex": "",
+    "dottedOctal": "",
+    "shortForm": "",
+    "mapped": "",
+    "mappedHex": "",
+    "compat": "",
+    "nat64": "",
+    "sixToFour": "",
+    "splitTo": "",
+    "showingFirst": "",
+    "subnetCount": "",
+    "compressed": "",
+    "expanded": "",
+    "zone": "",
+    "embeddedIPv4": "",
+    "teredoServer": "",
+    "teredoClient": "",
+    "teredoPort": "",
+    "teredoCone": "",
+    "locallyAssigned": "",
+    "globalId": "",
+    "subnetId": "",
+    "mcastScope": "",
+    "flags": "",
+    "flagT": "",
+    "flagP": "",
+    "flagR": "",
+    "noFlags": "",
+    "solicitedNodeSuffix": "",
+    "iid": "",
+    "mac": "",
+    "solicitedNode": "",
+    "universalMac": "",
+    "localMac": "",
+    "privacyIid": "",
+    "subnetRouterAnycast": "",
+    "slash64s": "",
+    "start": "",
+    "end": "",
+    "aggregated": "",
+    "aggregationSummary": "",
+    "invalidTokens": ""
+  },
+  "bulklookup": {
+    "Title": "",
+    "Note": "",
+    "Note2": "",
+    "SourceWithBuild": "",
+    "SourceFallback": "",
+    "InputLabel": "",
+    "Placeholder": "",
+    "FirstPerLine": "",
+    "FirstPerLineHint": "",
+    "status": {
+      "empty": "",
+      "none": "",
+      "ready": "",
+      "new": "",
+      "existing": "",
+      "reserved": "",
+      "cidr": "",
+      "split": "",
+      "known": "",
+      "noRoom": "",
+      "running": "",
+      "runningSplit": "",
+      "updating": ""
+    },
+    "Run": "",
+    "RunCountsOnly": "",
+    "RunIdle": "",
+    "Unanswered": "",
+    "RunFailed": "",
+    "RunRateLimited": "",
+    "Paused": "",
+    "PausedRateLimited": "",
+    "PausedFailed": "",
+    "Continue": "",
+    "StorageError": "",
+    "stat": {
+      "rows": "",
+      "countries": "",
+      "asns": "",
+      "frequency": "",
+      "topShare": "",
+      "onceShare": ""
+    },
+    "ClearAll": "",
+    "OverviewTitle": "",
+    "MapTitle": "",
+    "tab": {
+      "ips": "",
+      "analysis": ""
+    },
+    "FilterPlaceholder": "",
+    "ClearSearch": "",
+    "BatchFilter": "",
+    "AllBatches": "",
+    "BatchLabel": "",
+    "ExportCsv": "",
+    "StarredOnly": "",
+    "NoMatches": "",
+    "ClearTitle": "",
+    "ClearBody": "",
+    "KeepStarred": "",
+    "Cancel": "",
+    "Save": "",
+    "ClearConfirm": "",
+    "Unknown": "",
+    "col": {
+      "star": "",
+      "ip": "",
+      "country": "",
+      "city": "",
+      "asn": "",
+      "org": "",
+      "count": "",
+      "note": "",
+      "actions": ""
+    },
+    "Star": "",
+    "Unstar": "",
+    "Delete": "",
+    "IpDetails": "",
+    "CheckBlocklist": "",
+    "EditNote": "",
+    "NotePlaceholder": "",
+    "PageRange": "",
+    "PageSize": "",
+    "PagePrev": "",
+    "PageNext": "",
+    "PickHint": "",
+    "PanelHint": {
+      "country": "",
+      "asn": "",
+      "block": ""
+    },
+    "WeightLabel": "",
+    "ByIps": "",
+    "ByHits": "",
+    "PanelCountry": "",
+    "PanelAsn": "",
+    "PanelBlock": "",
+    "ShowLess": "",
+    "MoreEntries": "",
+    "TopGroupsShare": "",
+    "MapHint": {
+      "ips": "",
+      "hits": ""
+    },
+    "MapUnavailable": "",
+    "MapTooltip": {
+      "ips": "",
+      "hits": ""
+    }
+  },
+  "snapshots": {
+    "Title": "",
+    "Note": "",
+    "SaveNow": "",
+    "SmartSkipped": "",
+    "ChangedTitle": "",
+    "ChangedNote": "",
+    "ChangedView": "",
+    "IntroTitle": "",
+    "IntroNote": "",
+    "SaveNowRunning": "",
+    "SaveNowFailed": "",
+    "StorageFailed": "",
+    "EmptyTitle": "",
+    "EmptyNote": "",
+    "ListLabel": "",
+    "ThisVisit": "",
+    "TimeRange": "",
+    "Pin": "",
+    "Pinned": "",
+    "Unpin": "",
+    "PinLimitTitle": "",
+    "PinLimit": "",
+    "Rename": "",
+    "RenameTitle": "",
+    "NameLabel": "",
+    "RenameHint": "",
+    "Save": "",
+    "Delete": "",
+    "AllSnapshots": "",
+    "Cancel": "",
+    "CompareWithThis": "",
+    "Compare": "",
+    "Comparing": "",
+    "CompareWith": "",
+    "ComparePrevious": "",
+    "OldestNote": "",
+    "NotRun": "",
+    "NotRunNote": "",
+    "NotRunSpeedNote": "",
+    "LayoutLabel": "",
+    "LayoutUnified": "",
+    "LayoutSplit": "",
+    "ShowDrift": "",
+    "DriftHint": "",
+    "ExpandAll": "",
+    "CollapseAll": "",
+    "NoChanges": "",
+    "OnlyHere": "",
+    "OnlyThere": "",
+    "CountChanged": "",
+    "CountOnlyHere": "",
+    "CountOnlyThere": "",
+    "NotRunThere": "",
+    "SideCompared": "",
+    "SideViewed": "",
+    "Yes": "",
+    "No": "",
+    "fields": {
+      "ip": "",
+      "countryCode": "",
+      "region": "",
+      "city": "",
+      "timezone": "",
+      "asn": "",
+      "isp": "",
+      "anonymity": "",
+      "ipType": "",
+      "nativeIP": "",
+      "qualityScore": "",
+      "anonymityProtocol": "",
+      "anonymityProvider": "",
+      "name": "",
+      "status": "",
+      "timeMs": "",
+      "minTimeMs": "",
+      "custom": "",
+      "url": "",
+      "natType": "",
+      "org": "",
+      "downloadMbps": "",
+      "uploadMbps": "",
+      "latencyMs": "",
+      "jitterMs": "",
+      "loadedLatencyDownMs": "",
+      "loadedLatencyUpMs": "",
+      "qualities": {
+        "streaming": "",
+        "gaming": "",
+        "rtc": ""
+      },
+      "scores": {
+        "streaming": "",
+        "gaming": "",
+        "rtc": ""
+      },
+      "connection": {
+        "ip": "",
+        "colo": "",
+        "coloCountryCode": "",
+        "coloCity": ""
+      }
+    }
+  },
+  "whois": {
+    "Title": "جست‌وجوی Whois",
+    "Note": "Whois برای استعلام داده‌های ثبت عمومی دامنه، IP یا شماره AS (مانند AS13335) استفاده می‌شود. اطلاعات ثبت‌کننده، تاریخ ثبت و انقضا بسته به نوع استعلام متفاوت است؛ بعضی پسوندهای دامنه اطلاعات عمومی ندارند.",
+    "Note2": "برای شروع، نام دامنه، IP یا شماره AS (مثلاً AS13335) را وارد کنید:",
+    "Note3": "اطلاعات Whois شامل فیلدهای گوناگون است؛ در ادامه داده خام نمایش داده می‌شود.",
+    "Placeholder": "دامنه، IP یا شماره AS",
+    "invalidURL": "نام دامنه، IP یا شماره AS نامعتبر است",
+    "reservedIP": "IPهای خصوصی یا رزروشده رکورد ثبت عمومی ندارند.",
+    "noData": "داده عمومی Whois یا RDAP برای این پرس‌وجو وجود ندارد.",
+    "fetchError": "دریافت نتایج ناموفق بود یا نتیجه‌ای وجود ندارد",
+    "Provider": "ارائه‌دهنده اطلاعات"
+  },
+  "asnprofile": {
+    "Title": "",
+    "Note": "",
+    "InputLabel": "",
+    "Placeholder": "",
+    "Lookup": "",
+    "invalidInput": "",
+    "noData": "",
+    "loadError": "",
+    "partial": "",
+    "tier1": "",
+    "facts": {
+      "rank": "",
+      "rankSource": "",
+      "announcedIpv4": "",
+      "ipv4Share": "",
+      "prefixes": "",
+      "users": ""
+    },
+    "registration": {
+      "title": "",
+      "registry": "",
+      "status": "",
+      "registered": "",
+      "lastChanged": "",
+      "abuse": "",
+      "raw": "",
+      "copyRaw": ""
+    },
+    "reputation": {
+      "title": "",
+      "source": "",
+      "desc": "",
+      "abuse": "",
+      "vpn": "",
+      "proxy": "",
+      "ratio": "",
+      "belowBaseline": "",
+      "drop": "",
+      "updated": "",
+      "level": {
+        "none": "",
+        "low": "",
+        "medium": "",
+        "high": ""
+      }
+    },
+    "traffic": {
+      "title": "",
+      "desc": ""
+    },
+    "map": {
+      "title": "",
+      "desc": ""
+    },
+    "prefixes": {
+      "title": "",
+      "desc": "",
+      "counts": "",
+      "rpki": "",
+      "rpkiValid": "",
+      "family": "",
+      "all": "",
+      "copy": "",
+      "download": "",
+      "prefix": "",
+      "size": "",
+      "rpkiColumn": "",
+      "visibility": "",
+      "shown": "",
+      "showMore": ""
+    },
+    "rpki": {
+      "valid": "",
+      "invalid": "",
+      "unknown": ""
+    },
+    "connectivity": {
+      "title": "",
+      "desc": "",
+      "cone": "",
+      "providers": "",
+      "peers": "",
+      "customers": "",
+      "none": ""
+    },
+    "peering": {
+      "title": "",
+      "desc": "",
+      "policy": "",
+      "traffic": "",
+      "ratio": "",
+      "irr": "",
+      "website": "",
+      "scope": "",
+      "exchanges": "",
+      "facilities": "",
+      "rs": "",
+      "rsTitle": "",
+      "showAll": "",
+      "showLess": "",
+      "types": {
+        "isp": "",
+        "nsp": "",
+        "content": "",
+        "enterprise": "",
+        "education": "",
+        "nonProfit": "",
+        "government": "",
+        "routeServer": "",
+        "routeCollector": "",
+        "networkServices": ""
+      },
+      "scopes": {
+        "regional": "",
+        "northAmerica": "",
+        "asiaPacific": "",
+        "europe": "",
+        "southAmerica": "",
+        "africa": "",
+        "australia": "",
+        "middleEast": "",
+        "global": ""
+      },
+      "ratios": {
+        "balanced": "",
+        "mostlyInbound": "",
+        "heavyInbound": "",
+        "mostlyOutbound": "",
+        "heavyOutbound": ""
+      },
+      "policies": {
+        "open": "",
+        "selective": "",
+        "restrictive": "",
+        "no": ""
+      }
+    }
+  },
+  "enhanceddnsleaktest": {
+    "Title": "آزمون پیشرفته نشت DNS",
+    "Note": "",
+    "Note2": "",
+    "Note3": "",
+    "Run": "اجرای آزمون",
+    "RunAgain": "اجرای دوباره",
+    "RunningProbes": "در حال ارسال درخواست‌های DNS…",
+    "PollingResult": "در حال جمع‌آوری نتایج…",
+    "FetchError": "دریافت نتایج آزمون نشت DNS ناموفق بود؛ بعداً دوباره تلاش کنید.",
+    "Empty": "هیچ resolver در این نشست ثبت نشد. ممکن است درخواست‌ها در کش مرورگر پاسخ داده شده باشند؛ کمی بعد دوباره تلاش کنید.",
+    "TableTitle": "درخواست‌های DNS ثبت‌شده",
+    "DedupeToggle": "پنهان‌کردن موارد تکراری",
+    "Flow": {
+      "Probing": "در حال ارسال درخواست {current} از {total}…",
+      "Waiting": "در انتظار رسیدن DNS بازگشتی به سرور نام (معمولاً ۱ تا ۳ ثانیه).",
+      "Fetching": "در حال دریافت درخواست‌های DNS ثبت‌شده…",
+      "Done": "آزمون تکمیل شد."
+    },
+    "DnssecChip": {
+      "Signed": "درخواست امضاهای DNSSEC",
+      "Unsigned": "امضاهای DNSSEC درخواست نشده‌اند",
+      "Validated": "اعتبارسنجی عادی DNSSEC",
+      "CdSet": "اعتبارسنجی DNSSEC غیرفعال است"
+    },
+    "Summary": {
+      "ResolverCount": "resolverهای یکتا",
+      "RawCount": "تعداد ثبت‌های خام",
+      "DnssecPosture": "وضعیت DNSSEC",
+      "DnssecGood": "سازگار با DNSSEC؛ همه resolverها امضا درخواست کرده‌اند و هیچ‌کدام درخواست صرف‌نظر از اعتبارسنجی نداده‌اند.",
+      "DnssecNoDo": "ضعیف؛ دست‌کم یک resolver امضاهای DNSSEC درخواست نکرده است.",
+      "DnssecCdSet": "نیازمند بررسی؛ دست‌کم یک resolver درخواست صرف‌نظر از اعتبارسنجی داده است.",
+      "DnssecNone": "هنوز اطلاعاتی وجود ندارد."
+    },
+    "Fields": {
+      "ResolverIP": "IP حل‌کننده DNS",
+      "Location": "موقعیت",
+      "ASN": "سازمان / ASN",
+      "QueryType": "نوع رکورد",
+      "Transport": "پروتکل انتقال",
+      "ECS": "ECS"
+    },
+    "Legend": {
+      "Title": "راهنمای فیلدها",
+      "ResolverIP": "",
+      "QueryType": "",
+      "Transport": "",
+      "ECS": "",
+      "DO": "",
+      "CD": ""
+    }
+  },
+  "dnsresolver": {
+    "Title": "بررسی پاسخ DNS",
+    "Note": "یک دامنه را هم‌زمان از طریق DNS سنتی و DNS روی HTTPS با چند ارائه‌دهنده عمومی در جهان بررسی کنید. تفاوت پاسخ‌ها ممکن است ناشی از CDN، کش قدیمی یا فیلتر و تغییر مسیر باشد. نوع رکورد و دامنه را انتخاب کنید؛ هر ردیف منطقه resolver را نشان می‌دهد و جدول قابل فیلتر است.",
+    "Note2": "برای شروع بررسی، URL یا نام دامنه را وارد کنید:",
+    "Placeholder": "URL یا نام دامنه",
+    "invalidURL": "URL یا نام دامنه نامعتبر است",
+    "fetchError": "دریافت نتایج DNS ناموفق بود",
+    "Provider": "ارائه‌دهنده DNS",
+    "Result": "نتیجه",
+    "Record": "رکورد",
+    "AllRegions": "همه مناطق",
+    "HintWithCode": "{hint} ({code})",
+    "Failure": {
+      "nodata": {
+        "Label": "رکورد موجود نیست",
+        "Hint": "دامنه وجود دارد، اما رکوردی از این نوع ندارد."
+      },
+      "nxdomain": {
+        "Label": "دامنه پیدا نشد",
+        "Hint": "resolver گزارش می‌کند که دامنه وجود ندارد."
+      },
+      "servfail": {
+        "Label": "استعلام ناموفق بود",
+        "Hint": "resolver نتوانست استعلام را کامل کند؛ ممکن است اعتبارسنجی DNSSEC ناموفق باشد یا سرور معتبر در دسترس نباشد."
+      },
+      "refused": {
+        "Label": "درخواست رد شد",
+        "Hint": "resolver درخواست را نپذیرفت یا پشتیبانی نمی‌کند؛ ممکن است به سیاست یا فیلتر خود مربوط باشد."
+      },
+      "timeout": {
+        "Label": "مهلت پاسخ تمام شد",
+        "Hint": "resolver به‌موقع پاسخ نداد."
+      },
+      "unavailable": {
+        "Label": "resolver در دسترس نیست",
+        "Hint": "اتصال به resolver ناموفق بود یا خطا برگرداند."
+      },
+      "malformed": {
+        "Label": "پاسخ نامعتبر",
+        "Hint": "پاسخ resolver قابل خواندن نبود."
+      }
+    }
+  },
+  "ruletest": {
+    "Title": "",
+    "Name": "",
+    "Note": "",
+    "StatusWait": "",
+    "StatusTesting": "",
+    "StatusError": "",
+    "Country": "",
+    "RefreshAll": ""
+  },
+  "Tooltips": {
+    "RefreshIPCard": "به‌روزرسانی کارت IP",
+    "SaveAsImage": "ذخیره به صورت تصویر",
+    "RefreshConnectivityTests": "اجرای دوباره آزمون‌های دسترسی",
+    "RefreshWebRTC": "اجرای دوباره آزمون نشت WebRTC",
+    "RefreshDNSLeakTest": "اجرای دوباره آزمون نشت DNS",
+    "SpeedTestButton": "شروع یا توقف موقت تست سرعت",
+    "ShowASNInfo": "نمایش جزئیات AS",
+    "ShowASNHistory": "نمایش تاریخچه ASN",
+    "ShowASNConnectivity": "نمایش ارتباطات ASN",
+    "CopyIP": "کپی IP",
+    "CopySdpLog": "کپی گزارش SDP",
+    "ViewOnMap": "مشاهده موقعیت روی نقشه",
+    "ShowCountryTraffic": "نمایش الگوی فعالیت آنلاین",
+    "InfoMask": "پنهان‌کردن اطلاعات IP",
+    "Snapshots": "مشاهده تاریخچه گزارش‌ها",
+    "ShareReport": "ساخت گزارش تشخیصی",
+    "QueryIP": "استعلام IP",
+    "GithubLink": "مشاهده سورس در GitHub"
+  },
+  "report": {
+    "Title": "",
+    "Note": "",
+    "SectionsLabel": "",
+    "NotTested": "",
+    "MaskTail": "",
+    "TtlLabel": "",
+    "Ttl1": "",
+    "Ttl3": "",
+    "Ttl7": "",
+    "Preview": "",
+    "CreateLink": "",
+    "CopyAI": "",
+    "DownloadJson": "",
+    "CopyLink": "",
+    "NoSelection": "",
+    "CreateFailed": "",
+    "LinkOnce": "",
+    "ExpiresAt": "",
+    "CopiedTitle": "",
+    "CopiedMessage": "",
+    "ai": {
+      "Heading": "",
+      "Intro": "",
+      "Masked": "",
+      "Instruction": "",
+      "Sections": {
+        "ipinfo": "",
+        "connectivity": "",
+        "webrtc": "",
+        "dnsleak": "",
+        "speedtest": "",
+        "pingtest": "",
+        "mtrtest": "",
+        "ruletest": "",
+        "browserinfo": "",
+        "adblocktest": "",
+        "invisibility": "",
+        "enhanceddnsleak": "",
+        "persona": ""
+      }
+    }
+  },
+  "reportPage": {
+    "Loading": "",
+    "NotFound": "",
+    "NotFoundNote": "",
+    "LoadFailed": "",
+    "Unsupported": "",
+    "GeneratedBy": "",
+    "Stale": "",
+    "TestMine": "",
+    "Col": {
+      "Source": "",
+      "Name": "",
+      "IP": "",
+      "Location": "",
+      "ISP": "",
+      "Status": "",
+      "Server": "",
+      "Provider": "",
+      "Target": "",
+      "UniqueIPs": "",
+      "Resolvers": ""
+    },
+    "Dnssec": {
+      "ok": "",
+      "partial": "",
+      "none": ""
+    }
+  },
+  "ipInfos": {
+    "Title": "اطلاعات IP",
+    "Notes": "برنامه ابتدا IP شما را از چند منبع، شامل IPv4 و IPv6، بررسی می‌کند؛ سپس داده‌های موقعیت تقریبی را از منبع انتخابی دریافت می‌کند. اگر فقط یکی از دو نوع IP در دسترس باشد، منبع دیگر خالی نمایش داده می‌شود.",
+    "Source": "منبع بررسی IP",
+    "Country": "کشور یا منطقه",
+    "Region": "استان یا ایالت",
+    "City": "شهر",
+    "TimeZone": "منطقه زمانی",
+    "ISP": "ارائه‌دهنده اینترنت (ISP)",
+    "ASN": "ASN",
+    "Coordinates": "مختصات",
+    "IPv4Error": "خطا در دریافت یا عدم دسترسی به IPv4",
+    "IPv6Error": "خطا در دریافت یا عدم دسترسی به IPv6",
+    "type": "نوع",
+    "anonymity": {
+      "label": "ناشناس‌ساز",
+      "tor": "گره خروجی Tor",
+      "relay": "iCloud Private Relay",
+      "residential": "پراکسی خانگی",
+      "suspectedResidential": "پراکسی خانگی احتمالی",
+      "proxy": "پراکسی",
+      "proxySuspected": "پراکسی احتمالی",
+      "vpn": "VPN",
+      "vpnSuspected": "VPN احتمالی",
+      "detected": "شناسایی شد",
+      "none": "شناسایی نشد"
+    },
+    "qualityScore": "کیفیت IP",
+    "qualityScoreUnknown": "امتیاز نامشخص",
+    "advancedUnlockCta": "برای جلوگیری از سوءاستفاده، ورود لازم است",
+    "advancedSignInCta": "ورود",
+    "advancedQuotaCta": "سهمیه ماهانه داده‌های پیشرفته IP تمام شده است",
+    "advancedCooldownCta": "به سقف ۲۴ ساعته داده‌های پیشرفته IP رسیده‌اید",
+    "ASNInfo": {
+      "trafficPercentage": "",
+      "note": "",
+      "asnName": "",
+      "asnOrgName": "",
+      "asnCountryCode": "",
+      "estimatedUsers": "",
+      "connectionQuality": "",
+      "connectionQualityTooltip": "",
+      "speedDownload": "",
+      "speedUpload": "",
+      "latency": "",
+      "jitter": "",
+      "IPv4_Pct": "",
+      "IPv6_Pct": "",
+      "HTTP_Pct": "",
+      "HTTPS_Pct": "",
+      "Desktop_Pct": "",
+      "Mobile_Pct": "",
+      "Bot_Pct": "",
+      "Human_Pct": "",
+      "openProfile": ""
+    },
+    "ASNHistory": {
+      "announcedPrefixes": "",
+      "note": "",
+      "empty": "",
+      "error": "",
+      "seenBy": ""
+    },
+    "ASNConnectivity": {
+      "note": "",
+      "empty": "",
+      "error": "",
+      "expand": "",
+      "dialogTitle": "",
+      "legendOrigin": "",
+      "legendTier1": "",
+      "legendIntermediate": "",
+      "legendTransit": "",
+      "legendPeering": "",
+      "zoomIn": "",
+      "zoomOut": "",
+      "zoomReset": ""
+    },
+    "advancedData": {
+      "type": {
+        "Residential": "خانگی",
+        "Wireless": "بی‌سیم",
+        "Business": "تجاری",
+        "Hosting": "میزبانی",
+        "unknownType": "نوع نامشخص"
+      },
+      "Nativeness": "تطابق جغرافیایی ASN و IP",
+      "NativeIPYes": "هماهنگ",
+      "NativeIPNo": "ناهماهنگ",
+      "nativenessTooltip": "آیا کشور ثبت‌شده ASN با کشور تخمینی IP تطابق دارد؟"
+    },
+    "scoreDetails": {
+      "toggle": "",
+      "explainTitle": "",
+      "explain": {
+        "unknownOperator": "",
+        "summary": {
+          "lowRisk": "",
+          "mediumRisk": "",
+          "highRisk": ""
+        },
+        "network": {
+          "datacenter": "",
+          "mobile": "",
+          "satellite": "",
+          "isp": ""
+        },
+        "anonymity": {
+          "none": "",
+          "tor": "",
+          "relay": "",
+          "proxySingle": "",
+          "proxyMulti": "",
+          "residentialProxy": "",
+          "residentialProxySuspected": "",
+          "residentialProxySuspectedUndated": "",
+          "vpnSingle": "",
+          "vpnMulti": ""
+        },
+        "anonymityLastSeen": "",
+        "reputation": {
+          "none": "",
+          "low": "",
+          "lowDated": "",
+          "medium": "",
+          "mediumDated": "",
+          "high": "",
+          "highDated": ""
+        },
+        "asn": {
+          "none": "",
+          "low": "",
+          "medium": "",
+          "high": ""
+        }
+      },
+      "tagsTitle": "",
+      "blocklistHint": "",
+      "blocklistLink": "",
+      "tagState": {
+        "yes": "",
+        "no": "",
+        "suspected": ""
+      },
+      "tags": {
+        "isDatacenter": "",
+        "isResidential": "",
+        "isMobile": "",
+        "isSatellite": "",
+        "isProxy": "",
+        "isVPN": "",
+        "isResidentialProxy": "",
+        "isRelay": "",
+        "isTor": "",
+        "isAbuser": "",
+        "isCrawler": "",
+        "isNative": ""
+      }
+    },
+    "abuseLevel": {
+      "label": "فعالیت سوءاستفاده",
+      "none": "شناسایی نشد",
+      "low": "گاه‌به‌گاه",
+      "medium": "متوسط",
+      "high": "مکرر",
+      "detected": "شناسایی شد"
+    },
+    "sourceMetrics": {
+      "fraudScore": "امتیاز تقلب",
+      "abuserScore": "امتیاز سوءاستفاده شبکه"
+    },
+    "scenarioFriction": {
+      "label": "",
+      "toggle": "",
+      "breakdown": "",
+      "introTitle": "",
+      "intro": "",
+      "listTitle": "",
+      "scenarios": {
+        "signup": "",
+        "payments": "",
+        "finance": "",
+        "streaming": "",
+        "availability": "",
+        "browsing": "",
+        "posting": "",
+        "localSocial": "",
+        "localSocialIn": "",
+        "automation": "",
+        "email": ""
+      },
+      "verdict": {
+        "default": {
+          "low": "",
+          "medium": "",
+          "high": ""
+        },
+        "availability": {
+          "low": "",
+          "medium": "",
+          "high": ""
+        }
+      },
+      "personaHint": "",
+      "personaLink": ""
+    },
+    "sourceFields": {
+      "source": "منبع داده",
+      "sentence": "پایگاه موقعیت IP: {source}. از تنظیمات می‌توانید آن را تغییر دهید."
+    },
+    "countryTraffic": {
+      "subtitle": "",
+      "human": "",
+      "loading": "",
+      "error": ""
+    }
+  },
+  "serviceStatus": {
+    "Title": "وضعیت سرویس‌ها",
+    "Note": "اگر سرویسی باز نمی‌شود، ممکن است مشکل از سرویس باشد، نه اتصال شما. این بخش وضعیت سرویس‌های شناخته‌شده اینترنت را نمایش می‌دهد؛ کارت را باز کنید تا جزئیات و رخدادهای اخیر را ببینید.",
+    "Refresh": "به‌روزرسانی وضعیت سرویس‌ها",
+    "LastChecked": "آخرین بررسی",
+    "AllOperational": "همه سرویس‌ها فعال‌اند",
+    "ComponentsTitle": "سرویس‌ها",
+    "IncidentsTitle": "اختلالات اخیر",
+    "NoComponents": "جزئیات سرویس موجود نیست.",
+    "NoRecentIncidents": "اختلال اخیری ثبت نشده است.",
+    "Loading": "در حال بارگذاری…",
+    "Checking": "در حال بررسی…",
+    "GroupIssues": "دارای اختلال",
+    "GroupOperational": "فعال",
+    "IncidentsError": "دریافت اختلالات ناموفق بود.",
+    "ComponentsError": "دریافت سرویس‌ها ناموفق بود.",
+    "indicator": {
+      "minor": "اختلال جزئی",
+      "major": "قطعی عمده",
+      "critical": "قطعی بحرانی",
+      "maintenance": "در حال نگهداری",
+      "unknown": "وضعیت نامشخص"
+    },
+    "component": {
+      "operational": "فعال",
+      "degraded_performance": "افت عملکرد",
+      "partial_outage": "اختلال جزئی",
+      "major_outage": "قطعی گسترده",
+      "under_maintenance": "در حال نگهداری"
+    },
+    "incidentStatus": {
+      "investigating": "در حال بررسی",
+      "identified": "مشکل شناسایی شد",
+      "monitoring": "در حال پایش",
+      "resolved": "رفع شده",
+      "postmortem": "گزارش پس از رخداد",
+      "scheduled": "زمان‌بندی شده",
+      "in_progress": "در حال انجام",
+      "verifying": "در حال تأیید",
+      "completed": "تکمیل شده"
+    }
+  },
+  "connectivity": {
+    "Title": "بررسی دسترسی شبکه",
+    "Note": "این آزمون امکان دسترسی به وب‌سایت را بررسی می‌کند. تأخیر بیشتر یعنی پاسخ کندتر در این آزمون. می‌توانید وب‌سایت‌های پرکاربرد خود را به فهرست اضافه کنید.",
+    "StatusWait": "در انتظار آزمون",
+    "StatusTesting": "در حال آزمون…",
+    "StatusAvailable": "در دسترس",
+    "StatusUnavailable": "در دسترس نیست",
+    "StatusTimeout": "پایان مهلت یا عدم دسترسی",
+    "checking": "در حال بررسی…",
+    "minTestTime": "کمترین زمان آزمون: ",
+    "RefreshThisTest": "تکرار این آزمون",
+    "OpenSite": "باز کردن وب‌سایت",
+    "RoundCount": "دور {n}: ",
+    "addCustom": {
+      "AddCard": "افزودن آزمون",
+      "Title": "افزودن آزمون سفارشی",
+      "Hint": "آزمون با بارگذاری آیکون سایت از طریق HTTPS انجام می‌شود. برخی سایت‌ها به این روش پاسخ نمی‌دهند. آزمون‌های سفارشی در مرورگر ذخیره می‌شوند.",
+      "ProbeBlockedNote": "سیاست‌های امنیتی برخی سایت‌ها آزمون از مبدأ دیگر را مسدود می‌کنند؛ ممکن است سایت در آزمون ناموفق باشد اما در مرورگر باز شود.",
+      "NameLabel": "نام",
+      "NamePlaceholder": "مثلاً ویکی‌پدیا",
+      "UrlLabel": "URL",
+      "UrlPlaceholder": "مثلاً wikipedia.org",
+      "Add": "افزودن",
+      "Remove": "حذف آزمون",
+      "NameRequired": "نام را وارد کنید.",
+      "UrlRequired": "URL را وارد کنید.",
+      "InvalidUrl": "URL معتبر نیست.",
+      "LimitReached": "به سقف ۶۰ آزمون رسیده‌اید.",
+      "LastTargetTitle": "حذف امکان‌پذیر نیست",
+      "LastTargetMessage": "حداقل یک سایت باید باقی بماند."
+    },
+    "importDialog": {
+      "Title": "افزودن یا وارد کردن آزمون‌ها",
+      "CustomOption": "افزودن سفارشی",
+      "ImportOption": "وارد کردن فهرست",
+      "SiteCount": "{n} سایت",
+      "Import": "وارد کردن",
+      "NotEnoughCapacity": "ظرفیت کافی نیست؛ این فهرست به {need} جایگاه نیاز دارد و فقط {free} جایگاه باقی مانده است.",
+      "Destination": "افزودن به",
+      "ImportAsNew": "وارد کردن به‌عنوان فهرست جدید",
+      "MissingCountry": "کشور خود را پیدا نکردید؟ {link}",
+      "MissingCountryLink": "فهرست آن را اضافه کنید"
+    },
+    "lists": {
+      "Tab": "فهرست‌ها",
+      "Mine": "سایت‌های من",
+      "Manage": "مدیریت فهرست‌ها",
+      "NewListPlaceholder": "نام فهرست جدید",
+      "Create": "ایجاد",
+      "LimitReached": "حداکثر {limit} فهرست می‌توانید داشته باشید.",
+      "Rename": "تغییر نام",
+      "Delete": "حذف",
+      "MoveUp": "انتقال به بالا",
+      "MoveDown": "انتقال به پایین",
+      "DeleteNotEmpty": "پیش از حذف فهرست، همه سایت‌های آن را حذف کنید.",
+      "MineUndeletable": "فهرست پیش‌فرض قابل حذف نیست.",
+      "Save": "ذخیره",
+      "Cancel": "انصراف",
+      "Hint": "قبل از حذف فهرست، همه سایت‌های آن را حذف کنید؛ فهرست «سایت‌های من» باقی می‌ماند."
+    },
+    "importLists": {
+      "defaults": "پیش‌فرض سیستم",
+      "iran": "سرویس‌های پرکاربرد ایران",
+      "russia": "سرویس‌های ضروری روسیه",
+      "china": "سرویس‌های ضروری چین",
+      "brazil": "سرویس‌های ضروری برزیل",
+      "india": "سرویس‌های ضروری هند",
+      "nigeria": "سرویس‌های ضروری نیجریه",
+      "germany": "سرویس‌های ضروری آلمان",
+      "albania": "سرویس‌های ضروری آلبانی",
+      "kosovo": "سرویس‌های ضروری کوزوو",
+      "thailand": "سرویس‌های ضروری تایلند",
+      "mexico": "سرویس‌های ضروری مکزیک",
+      "greece": "سرویس‌های ضروری یونان",
+      "indonesia": "سرویس‌های ضروری اندونزی",
+      "france": "سرویس‌های ضروری فرانسه",
+      "ai": "سرویس‌های هوش مصنوعی",
+      "social": "شبکه‌های اجتماعی و پیام‌رسان‌ها",
+      "productivity": "کار و بهره‌وری",
+      "education": "آموزش آنلاین",
+      "streaming": "پخش آنلاین",
+      "music": "موسیقی و صدا",
+      "sports": "ورزش",
+      "travel": "سفر و رزرو",
+      "gaming": "بازی",
+      "developer": "ابزارهای توسعه‌دهندگان",
+      "cloud": "ابر و CDN",
+      "finance": "مالی و پرداخت",
+      "crypto": "صرافی‌های رمزارز",
+      "ecommerce": "فروشگاه‌های جهانی",
+      "news": "خبر و دانشنامه"
+    }
+  },
+  "webrtc": {
+    "id": "",
+    "Title": "آزمون نشت WebRTC",
+    "Name": "اتصال WebRTC",
+    "Note": "مرورگر هنگام برقراری ارتباط WebRTC ممکن است مسیر VPN یا پراکسی را دور بزند و IP واقعی را آشکار کند. آزمون، IPهای قابل مشاهده و نوع NAT را بررسی می‌کند. اگر IP یا منطقه با انتظار شما متفاوت است، احتمال نشت وجود دارد؛ نتیجه به‌تنهایی قطعی نیست.",
+    "StatusWait": "در انتظار آزمون",
+    "StatusTesting": "در حال آزمون…",
+    "StatusError": "خطای اتصال",
+    "StatusUnavailable": "WebRTC در دسترس نیست",
+    "SdpLog": "گزارش SDP",
+    "NATType": {
+      "srflx": "Port Restricted Cone یا Symmetric",
+      "prflx": "Port Restricted Cone",
+      "relay": "Symmetric",
+      "host": "Full Cone",
+      "unknown": "نوع نامشخص"
+    }
+  },
+  "dnsleaktest": {
+    "Name": "آزمون نقطه پایانی DNS",
+    "Title": "آزمون نشت DNS",
+    "Note": "حتی هنگام استفاده از VPN یا پراکسی، درخواست‌های DNS ممکن است از شبکه محلی عبور کنند و نام دامنه‌های بازدیدشده را آشکار کنند. این آزمون با مراجعه به دامنه‌ای تازه‌ساخته‌شده، منطقه پاسخ‌دهنده DNS را بررسی می‌کند. تفاوت منطقه می‌تواند نشانه احتمالی نشت DNS باشد، اما به‌تنهایی اثبات قطعی نیست.",
+    "EndpointCountry": "منطقه نقطه پایانی",
+    "StatusWait": "در انتظار آزمون",
+    "StatusTesting": "در حال آزمون…",
+    "StatusError": "خطای آزمون"
+  },
+  "speedtest": {
+    "Title": "تست سرعت اینترنت",
+    "Note": "آزمون از شبکه لبه Cloudflare استفاده می‌کند. حجم داده دانلود و آپلود را متناسب با نیازتان انتخاب کنید. بسته‌ها چهار بار ارسال و دریافت می‌شوند؛ به مصرف اینترنت توجه کنید. نتایج تقریبی‌اند و ممکن است سرعت واقعی متفاوت باشد.",
+    "Download": "دانلود",
+    "Upload": "آپلود",
+    "Latency": "تأخیر",
+    "Jitter": "نوسان تأخیر",
+    "phaseStandby": "آماده شروع آزمون",
+    "clientNode": "دستگاه شما",
+    "edgeAuto": "لبه Cloudflare",
+    "estimatedData": "مصرف تقریبی داده: {mb} مگابایت",
+    "scenarioTitle": "کیفیت کاربردها",
+    "detailsTitle": "جزئیات بار و اجرا",
+    "route": "مسیر آزمون:",
+    "cloudflareNode": "لبه Cloudflare: {colo}",
+    "coloLocation": "در {location}",
+    "loadedLatency": "تأخیر زیر بار: ",
+    "loadedJitter": "نوسان تأخیر زیر بار",
+    "dataUsed": "داده مصرف‌شده",
+    "duration": "مدت‌زمان",
+    "videoStreaming": "پخش ویدئو",
+    "gaming": "بازی آنلاین",
+    "rtc": "تماس تصویری",
+    "cloudSync": "همگام‌سازی ابری و پخش زنده",
+    "score": "امتیازهای کیفیت بر اساس تست سرعت:",
+    "connectionFrom": "آزمون سرعت از دستگاه شما با IP: ",
+    "connectionTo": " تا سرور آزمون:",
+    "connectionEnd": " .",
+    "testFailed": "اتصال به سرور تست سرعت ناموفق بود. اتصال را بررسی و دوباره امتحان کنید.",
+    "phases": {
+      "probe": "آزمون اولیه",
+      "latency": "آزمون تأخیر",
+      "download": "آزمون دانلود",
+      "upload": "آزمون آپلود"
+    },
+    "phasePaused": "{phase} — متوقف",
+    "phaseFinished": "آزمون کامل شد",
+    "phaseFailed": "آزمون ناموفق",
+    "quality": {
+      "bad": "ضعیف",
+      "poor": "نامطلوب",
+      "average": "متوسط",
+      "good": "خوب",
+      "great": "عالی"
+    },
+    "ToolHint": "پهنای باند تنها بخشی از ماجراست؛ با {ping} و {mtr} ارتباط شبکه‌تان با نقاط دیگر جهان را بررسی کنید."
+  },
+  "globalping": {
+    "Selected": "",
+    "Suggested": "",
+    "NoProbe": "",
+    "GroupFull": "",
+    "UnreachableTarget": "",
+    "ResultsHint": "",
+    "Asia": "",
+    "Europe": "",
+    "Africa": "",
+    "Americas": "",
+    "Oceania": ""
+  },
+  "pingtest": {
+    "EnterIPLabel": "IP مورد آزمون را وارد کنید",
+    "EnterIPPlaceholder": "مثلاً 1.1.1.1",
+    "UseStored": "استفاده از IP ذخیره‌شده",
+    "id": "",
+    "Title": "آزمون تأخیر جهانی",
+    "Note": "پینگ زمان رفت‌وبرگشت بسته‌های داده میان دو نقطه شبکه را اندازه می‌گیرد و یکی از معیارهای ارزیابی عملکرد اتصال است.",
+    "Note2": "IPCheck.ing از نقاط آزمون Globalping در سراسر جهان برای ارسال بسته‌های کوچک به IP شما استفاده می‌کند و زمان رفت‌وبرگشت را اندازه می‌گیرد. آزمون از مناطق مختلف، تصویری از کیفیت و پایداری اتصال به شبکه جهانی ارائه می‌دهد.",
+    "Note3": "IP مورد آزمون را انتخاب کنید.",
+    "SelectIP": "انتخاب IP",
+    "Region": "منطقه",
+    "MinDelay": "کمترین تأخیر (ms)",
+    "MaxDelay": "بیشترین تأخیر (ms)",
+    "AvgDelay": "میانگین تأخیر (ms)",
+    "TotalPackets": "کل بسته‌ها",
+    "PacketLoss": "اتلاف بسته",
+    "ReceivedPackets": "دریافت‌شده",
+    "DroppedPackets": "ازدست‌رفته",
+    "Error": "آزمون ناموفق بود؛ ممکن است IP برای آزمون پینگ مجاز نباشد."
+  },
+  "mtrtest": {
+    "EnterIPLabel": "IP مورد آزمون را وارد کنید",
+    "EnterIPPlaceholder": "مثلاً 1.1.1.1",
+    "UseStored": "استفاده از IP ذخیره‌شده",
+    "Title": "آزمون MTR",
+    "Note": "آزمون MTR با استفاده از نقاط Globalping، مسیر شبکه تا IP شما را از مناطق مختلف جهان بررسی می‌کند. MTR ترکیبی از traceroute و ping برای تشخیص کیفیت اتصال در لحظه است.",
+    "Note2": "این فرایند مسیرهای مختلف تا شبکه شما را بررسی و تأخیر و افت بسته هر گام را گزارش می‌کند؛ برای تشخیص ازدحام، تأخیر یا افت بسته مفید است.",
+    "Note3": "IP مورد آزمون را انتخاب کنید.",
+    "SelectIP": "انتخاب IP",
+    "Region": "منطقه",
+    "Error": "آزمون ناموفق بود؛ ممکن است IP برای آزمون MTR مجاز نباشد.",
+    "ColHost": "میزبان",
+    "ColIP": "IP",
+    "ColASN": "ASN",
+    "ColLoss": "اتلاف",
+    "ColSent": "ارسال‌شده",
+    "ColDrop": "ازدست‌رفته",
+    "ColRecv": "دریافت‌شده",
+    "ColLast": "آخرین",
+    "ColAvg": "میانگین",
+    "ColBest": "بهترین",
+    "ColWorst": "بدترین",
+    "ColStDev": "انحراف معیار",
+    "ColJitter": "نوسان تأخیر",
+    "NoReply": "بدون پاسخ"
+  },
+  "ipcheck": {
+    "Title": "بررسی IP",
+    "Placeholder": "مثلاً 1.1.1.1",
+    "Error": "یک IPv4 یا IPv6 معتبر وارد کنید.",
+    "reservedIP": "IPهای خصوصی، Loopback و سایر محدوده‌های رزروشده موقعیت جغرافیایی عمومی ندارند.",
+    "NoData": "اطلاعاتی برای این IP دریافت نشد؛ ممکن است مسیریابی‌پذیر نباشد یا منبع داده اطلاعاتی نداشته باشد."
+  },
+  "alert": {
+    "refreshEverythingMessage": "در حال به‌روزرسانی همه داده‌ها…",
+    "refreshEverythingTitle": "به‌روزرسانی",
+    "OhNo": "متأسفانه!",
+    "Congrats": "تبریک!",
+    "OhNo_Message": "برخی آزمون‌های دسترسی ناموفق بودند.",
+    "Congrats_Message": "همه آزمون‌های دسترسی موفق بودند.",
+    "maskedInfoTitle": "IPها پنهان شدند",
+    "maskedInfoMessage": "IPهای پوشانده‌شده در تصویر صفحه نمایش داده نمی‌شوند.",
+    "unmaskedInfoTitle": "IPها نمایان شدند",
+    "unmaskedInfoMessage": "هنگام اشتراک تصویر صفحه مراقب باشید.",
+    "SignInFailed": "ورود ناموفق بود",
+    "SignInFailedReason": "دلیل",
+    "IpGeoSourceFallbackTitle": "منبع موقعیت IP تغییر کرد",
+    "IpGeoSourceFallbackMessage": "{from} موقتاً در دسترس نیست؛ نتیجه فعلی از {to} دریافت شده است.",
+    "SignInEmailTakenTitle": "این ایمیل قبلاً استفاده شده است",
+    "SignInEmailTakenMessage": "حسابی با این ایمیل وجود دارد. لطفاً با {other} وارد شوید."
+  },
+  "shortcutKeys": {
+    "GoToTop": "",
+    "GoToBottom": "",
+    "ToggleDarkMode": "",
+    "RefreshEverything": "",
+    "RefreshIPCard": "",
+    "RefreshConnectivityTests": "",
+    "RefreshWebRTC": "",
+    "RefreshDNSLeakTest": "",
+    "SpeedTestButton": "",
+    "PingTest": "",
+    "MTRTest": "",
+    "RuleTest": "",
+    "DNSResolver": "",
+    "IPCheck": "",
+    "ToggleInfoMask": "",
+    "Snapshots": "",
+    "ShareReport": "",
+    "Help": "",
+    "HelpNote": "",
+    "GoNext": "",
+    "GoPrevious": "",
+    "OpenHighlightedTool": "",
+    "RefreshRuleTests": "",
+    "CensorshipCheck": "",
+    "Pulse": "",
+    "Whois": "",
+    "ServiceStatus": "",
+    "InvisibilityTest": "",
+    "EnhancedDnsLeakTest": "",
+    "MacChecker": "",
+    "IpCalculator": "",
+    "BulkLookup": "",
+    "BrowserInfo": "",
+    "AdblockTest": "",
+    "SecurityChecklist": "",
+    "PersonaCheck": "",
+    "IpBlocklist": "",
+    "AsnProfile": ""
+  },
+  "page": {
+    "title": "IPCheck.ing | بررسی IP، نشت DNS و کیفیت اتصال شبکه",
+    "description": "جعبه‌ابزار متن‌باز شبکه برای بررسی IP و موقعیت تقریبی، نشت WebRTC و DNS، کیفیت اتصال، سرعت اینترنت، تأخیر، MTR و Whois.",
+    "keywords": "بررسی آی پی، تست سرعت اینترنت، نشت DNS، بررسی WebRTC، کیفیت IP، پینگ، MTR، Whois، شبکه",
+    "footerLink": "",
+    "copyRightName": "برگرفته از ",
+    "copyRightLink": "",
+    "copyRightLinkName": ""
+  },
+  "helpModal": {
+    "Title": "",
+    "HomeOnly": ""
+  },
+  "footer": {
+    "Tagline": "جعبه‌ابزار رایگان و متن‌باز حریم خصوصی.",
+    "Project": "پروژه",
+    "Support": "مستندات و پشتیبانی",
+    "ShortcutGuide": "میانبرهای صفحه‌کلید",
+    "DeveloperDocs": "مستندات توسعه‌دهندگان",
+    "SelfHosting": "راهنمای میزبانی شخصی",
+    "ReportIssue": "گزارش مشکل",
+    "FeatureRequest": "پیشنهاد قابلیت",
+    "License": "مجوز AGPL-3.0",
+    "Contribute": "مشارکت",
+    "Clients": "کلاینت‌ها",
+    "Raycast": "افزونه Raycast",
+    "Lite": "نسخه سبک"
+  },
+  "about": {
+    "Title": "درباره پروژه",
+    "project": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "founderTitle": "درباره بنیان‌گذار",
+    "founder": [
+      "",
+      "",
+      ""
+    ],
+    "contactTitle": "ارتباط با ما",
+    "contact": [
+      "",
+      "",
+      ""
+    ],
+    "personal": "وب‌سایت شخصی",
+    "blog": "نوشته‌های وبلاگ",
+    "linkedIn": "LinkedIn",
+    "twitter": "Twitter",
+    "Sponsor": "حمایت از پروژه",
+    "Privacy": "حریم خصوصی",
+    "HelpCenter": "مرکز راهنما",
+    "Close": "بستن"
+  },
+  "acknowledgement": {
+    "Title": "",
+    "Note1": ""
+  },
+  "changelog": {
+    "Title": "تاریخچه تغییرات",
+    "add": "افزوده شد",
+    "improve": "بهبود یافت",
+    "fix": "اصلاح شد"
+  },
+  "pwa": {
+    "appDescription": "جعبه‌ابزار جامع IP",
+    "installDescription": "تا کنون {count} بار از IPCheck.ing استفاده کرده‌اید؛ برای دسترسی سریع‌تر آن را به‌عنوان برنامه نصب کنید."
+  }
+}
