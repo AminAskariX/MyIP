@@ -21,11 +21,21 @@ test('Persian pack has complete key shape and preserves placeholders', () => {
         translated++;
         assert.deepEqual(tokens(value), tokens(en.get(key)), key);
     }
-    assert.ok(translated >= 558, 'Persian coverage must not regress below first beta');
+    assert.ok(translated >= 943, 'Persian coverage must not regress below the current beta');
 });
 test('Persian locale is discoverable and retains English fallback', () => {
     assert.equal(getLocale('fa').status, 'beta');
     assert.equal(toHtmlLang('fa'), 'fa-IR');
     assert.equal(matchLocale('fa-IR'), 'fa');
     assert.deepEqual(fallbackChain('fa'), ['fa', 'en']);
+});
+
+test('IP calculator is fully translated', () => {
+    const en = flatten(load('en').ipcalculator);
+    const fa = flatten(load('fa').ipcalculator);
+    assert.deepEqual([...fa.keys()], [...en.keys()]);
+    for (const [key, value] of fa) {
+        assert.ok(value.trim(), key);
+        assert.deepEqual(tokens(value), tokens(en.get(key)), key);
+    }
 });
