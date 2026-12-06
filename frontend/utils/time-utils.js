@@ -4,6 +4,18 @@
 // every viewer reads their own locale; only tier rules and CJK spacing are
 // decided locally.
 
+// Persian UI dates use Solar Hijri explicitly, independent of ICU defaults or
+// a calendar/numbering override embedded in the locale. Keep the requested
+// timezone (or viewer timezone) and never change the timestamp itself.
+// Other locales keep their existing Intl behavior.
+const displayDateFormatter = (locale, options) => {
+    const isPersian = typeof locale === 'string' && /^fa(?:-|$)/i.test(locale);
+    return new Intl.DateTimeFormat(locale || undefined, isPersian
+        ? { ...options, calendar: 'persian', numberingSystem: 'arabext',
+            ...(options.timeStyle ? { hourCycle: 'h23' } : {}) }
+        : options);
+};
+
 /* ------------------------------------------------------------------ */
 /* UTC offsets & zone wall-clock time                                  */
 /* ------------------------------------------------------------------ */
@@ -64,7 +76,7 @@ export const getZoneLocalTime = (timezone, locale = 'en', at = new Date()) => {
     if (!timezone) return '';
 
     try {
-        return new Intl.DateTimeFormat(locale || undefined, {
+        return displayDateFormatter(locale, {
             timeZone: timezone,
             dateStyle: 'medium',
             timeStyle: 'short',
@@ -212,7 +224,7 @@ export const unixToDateTime = (timestamp, locale) => {
     const ms = Number(timestamp);
     if (!Number.isFinite(ms)) return '';
     try {
-        return new Intl.DateTimeFormat(locale || undefined, { dateStyle: 'medium' })
+        return displayDateFormatter(locale, { dateStyle: 'medium' })
             .format(new Date(ms));
     } catch {
         return '';
@@ -227,7 +239,7 @@ export const isoToDateTime = (iso, locale) => {
     const ms = Date.parse(iso ?? '');
     if (!Number.isFinite(ms)) return '';
     try {
-        return new Intl.DateTimeFormat(locale || undefined, {
+        return displayDateFormatter(locale, {
             dateStyle: 'medium',
             timeStyle: 'short',
         }).format(ms);
@@ -245,7 +257,7 @@ export const formatClockTime = (date, locale) => {
     const ms = new Date(date).getTime();
     if (!Number.isFinite(ms)) return '';
     try {
-        return new Intl.DateTimeFormat(locale || undefined, { timeStyle: 'short' }).format(ms);
+        return displayDateFormatter(locale, { timeStyle: 'short' }).format(ms);
     } catch {
         return '';
     }
@@ -266,7 +278,7 @@ export const formatIsoDate = (isoDate, locale) => {
     const key = locale || '';
     try {
         if (!isoDateFormatters.has(key)) {
-            isoDateFormatters.set(key, new Intl.DateTimeFormat(locale || undefined, {
+            isoDateFormatters.set(key, displayDateFormatter(locale, {
                 dateStyle: 'medium',
                 timeZone: 'UTC',
             }));

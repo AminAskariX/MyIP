@@ -403,3 +403,48 @@ describe('formatIsoDate', () => {
     assert.equal(formatIsoDate('2020-11-06', 'not a locale!'), '2020-11-06');
   });
 });
+
+describe('Persian Solar Hijri display dates', () => {
+    it('uses the Persian calendar and Persian digits at Nowruz and leap-year boundaries', () => {
+        assert.equal(formatIsoDate('2025-03-20', 'fa'), '۳۰ اسفند ۱۴۰۳');
+        assert.equal(formatIsoDate('2025-03-21', 'fa'), '۱ فروردین ۱۴۰۴');
+        assert.equal(formatIsoDate('2026-03-20', 'fa-IR'), '۲۹ اسفند ۱۴۰۴');
+        assert.equal(formatIsoDate('2026-03-21', 'fa-IR'), '۱ فروردین ۱۴۰۵');
+        assert.equal(formatIsoDate('2026-12-06', 'fa'), '۱۵ آذر ۱۴۰۵');
+    });
+
+    it('enforces Solar Hijri and Persian digits even with a Gregorian locale extension', () => {
+        assert.equal(formatIsoDate('2026-03-21', 'fa-IR-u-ca-gregory-nu-latn'), '۱ فروردین ۱۴۰۵');
+        assert.equal(formatIsoDate('2026-03-21', 'en'), 'Mar 21, 2026');
+    });
+
+    it('keeps target timezone rollover and the actual UTC instant', () => {
+        const at = new Date('2026-03-20T21:00:00Z');
+        const original = at.getTime();
+        const tehran = getZoneLocalTime('Asia/Tehran', 'fa', at);
+        const ny = getZoneLocalTime('America/New_York', 'fa', at);
+        assert.match(tehran, /۱ فروردین ۱۴۰۵.*۰:۳۰/u);
+        assert.match(ny, /۲۹ اسفند ۱۴۰۴.*۱۷:۰۰/u);
+        assert.equal(at.getTime(), original);
+    });
+
+    it('uses Persian dates for both numeric and ISO instants in the viewer timezone', () => {
+        const at = new Date('2026-12-06T12:00:00Z');
+        const expected = new Intl.DateTimeFormat('fa-IR', {
+            calendar: 'persian', numberingSystem: 'arabext', dateStyle: 'medium',
+        }).format(at);
+        assert.equal(unixToDateTime(at.getTime(), 'fa'), expected);
+        assert.ok(isoToDateTime(at.toISOString(), 'fa').includes(expected));
+        const clock = formatClockTime(at, 'fa');
+        assert.match(clock, /[۰-۹]+:[۰-۹]{2}/u);
+        assert.doesNotMatch(clock, /[0-9]/);
+    });
+
+    it('preserves invalid-input and release-label behavior', () => {
+        assert.equal(formatIsoDate('Beta', 'fa'), 'Beta');
+        assert.equal(isoToDateTime('invalid', 'fa'), '');
+        assert.equal(unixToDateTime(null, 'fa'), '');
+        assert.equal(getZoneLocalTime('Not/AZone', 'fa'), '');
+        assert.equal(formatClockTime(null, 'fa'), '');
+    });
+});
