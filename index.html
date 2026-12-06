@@ -325,6 +325,16 @@
   <script>
     (() => {
       const QUIPS = {
+        fa: [
+          'در حال نصب راه‌انداز کارت شبکه…',
+          'در حال تنظیم سوکت RJ45…',
+          'در حال اتصال فیبر به روتر…',
+          'در حال گردگیری درگاه اترنت…',
+          'در حال راه‌اندازی دوباره مودم (تلاش اول)…',
+          'در حال برقراری ارتباط سه‌مرحله‌ای با ارائه‌دهنده اینترنت…',
+          'در حال پرسیدن موقعیت شما از DNS…',
+          'تقریباً آماده است…',
+        ],
         en: [
           'Installing network card drivers…',
           'Lining up the RJ45 connector…',
@@ -391,6 +401,7 @@
       // whole sentences because the link position differs per language; the
       // markup's English text stays as the no-script fallback.
       const SLOW_HINTS = {
+        fa: 'انتظار طولانی شده؟ نسخه <a href="https://lite.ipcheck.ing/">IPCheck.ing Lite</a> را امتحان کنید یا صفحه را تازه‌سازی کنید.',
         en: 'Waiting too long? Try <a href="https://lite.ipcheck.ing/">IPCheck.ing Lite</a>, or refresh the page.',
         zh: '等得太久？试试 <a href="https://lite.ipcheck.ing/">IPCheck.ing Lite</a>，或刷新页面。',
         'zh-TW': '等太久了？試試 <a href="https://lite.ipcheck.ing/">IPCheck.ing Lite</a>，或重新整理頁面。',
@@ -421,7 +432,7 @@
 
       // A boot language's <html lang>, where it isn't the code itself
       // (htmlLang in common/locale-registry.js).
-      const HTML_LANGS = { zh: 'zh-CN' };
+      const HTML_LANGS = { zh: 'zh-CN', fa: 'fa-IR' };
 
       const pickLang = () => {
         const prefs = window.jnReadPrefs ? window.jnReadPrefs() : {};
@@ -439,6 +450,7 @@
       // shipped lang="en", Chromium takes the localized UI for English and
       // translates it. i18n.js sets it again once the locale pack loads.
       document.documentElement.lang = HTML_LANGS[lang] ?? lang;
+      document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
 
       const hintEl = document.getElementById('jn-loading-slow-hint');
       if (hintEl) hintEl.innerHTML = SLOW_HINTS[lang];
