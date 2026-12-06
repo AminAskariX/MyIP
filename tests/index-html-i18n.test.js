@@ -187,6 +187,7 @@ describe('index.html matchLang — the inline twin of matchLocale', () => {
         ['zh-TW', LOCALE_CODES],
         ['zh-Hans-CN', LOCALE_CODES],
         ['fr-CA', LOCALE_CODES],
+        ['fa-IR', LOCALE_CODES],
         ['de-CH', LOCALE_CODES],
         ['tr', LOCALE_CODES],
         ['', LOCALE_CODES],
@@ -229,6 +230,13 @@ describe('index.html pickLang — ?hl= first', () => {
     it('takes a matching ?hl= over the stored language', () => {
         assert.equal(pickLang({ search: '?hl=fr', stored: { lang: 'zh' } }), 'fr');
         assert.equal(pickLang({ search: '?hl=zh-tw', stored: { lang: 'en' } }), 'zh-TW');
+    });
+
+    it('selects Persian for regional tags, preferences and browser language', () => {
+        assert.equal(pickLang({ search: '?hl=fa-IR', stored: { lang: 'en' } }), 'fa');
+        assert.equal(pickLang({ stored: { lang: 'fa' }, browser: 'en' }), 'fa');
+        assert.equal(pickLang({ browser: 'fa-IR' }), 'fa');
+        assert.equal(pickLang({ search: '?hl=en', stored: { lang: 'fa' } }), 'en');
     });
 
     it('ignores an ?hl= matching no boot copy', () => {
