@@ -31,6 +31,10 @@ Feel free to bookmark the demo or deploy your own.
 
 </div>
 
+## Persian community edition
+
+This fork's default branch, `fa-ir`, includes an experimental Persian/RTL UI, Persian documentation, and explicit Solar Hijri (Jalali) date formatting with Persian digits. It preserves ISO/Unix timestamps and time zones. See the [Persian README](README.md) for scope and beta limitations. This is a fork-specific feature, not an upstream release.
+
 ## 👀 Features
 
 ### 🪪 Your IP & Identity
