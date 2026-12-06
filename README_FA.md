@@ -8,9 +8,10 @@
 [![License](https://img.shields.io/badge/License-AGPL--3.0-blue)](LICENSE)
 ![Language](https://img.shields.io/badge/Language-فارسی%20%2F%20RTL-0F766E)
 ![Release status](https://img.shields.io/badge/Status-Beta-EA580C)
+[![CI](https://github.com/AminAskariX/MyIP/actions/workflows/ci.yml/badge.svg?branch=fa-ir)](https://github.com/AminAskariX/MyIP/actions/workflows/ci.yml?query=branch%3Afa-ir)
 ![Stack](https://img.shields.io/badge/Vue%203-Express%205-334155)
 
-[English / README](README.md) · [راهنمای فارسی کار با ابزارها](MYIP_FA_GUIDE.md) · [تغییرات فارسی](MYIP_FA_CHANGELOG.md)
+[English README](README_EN.md) · [پروژه اصلی](https://github.com/jason5ng32/MyIP) · [راهنمای فارسی کار با ابزارها](MYIP_FA_GUIDE.md) · [تغییرات فارسی](MYIP_FA_CHANGELOG.md)
 
 [![MyIP upstream banner](public/github/gh_banner.png)](https://github.com/jason5ng32/MyIP)
 
@@ -113,7 +114,7 @@ docker run -d --name myip-fa --restart unless-stopped -p 127.0.0.1:18966:18966 m
 | `frontend/locales/fa.json` | متن‌های فارسی؛ کلیدهای خالی به انگلیسی برمی‌گردند |
 | `common/locale-registry.js` | ثبت locale با کد `fa` و برچسب HTML `fa-IR` |
 | `frontend/locales/i18n.js` | تعیین جهت سند متناسب با زبان فعال |
-| `README_FA.md` | معرفی و نصب فارسی |
+| `README.md` / `README_FA.md` | معرفی و نصب فارسی (نسخه‌های همسان) |
 | `MYIP_FA_GUIDE.md` | راهنمای خواندن نتایج و حریم خصوصی |
 | `MYIP_FA_CHANGELOG.md` | ثبت تغییرات و محدودیت‌های نسخه فارسی |
 

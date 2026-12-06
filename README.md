@@ -1,213 +1,143 @@
-# 🧰 MyIP - A Better IP Toolbox
-
+<!-- Persian edition documentation. Original project: jason5ng32/MyIP. -->
 <div align="center">
 
-![IPCheck.ing Banner](https://raw.githubusercontent.com/jason5ng32/MyIP/main/public/github/gh_banner.png)
+# 🌐 MyIP فارسی | ابزارک شبکه و حریم خصوصی
 
-<a href="https://trendshift.io/repositories/5332" target="_blank"><img src="https://trendshift.io/api/badge/repositories/5332" alt="jason5ng32%2FMyIP | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+**شبکه‌ات را بهتر بشناس؛ اتصال، IP و DNS را با یک نگاه بررسی کن.**
 
-[![Mentioned in Awesome Self Hosted](https://awesome.re/mentioned-badge.svg)](https://github.com/awesome-selfhosted/awesome-selfhosted)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-blue)](LICENSE)
+![Language](https://img.shields.io/badge/Language-فارسی%20%2F%20RTL-0F766E)
+![Release status](https://img.shields.io/badge/Status-Beta-EA580C)
+[![CI](https://github.com/AminAskariX/MyIP/actions/workflows/ci.yml/badge.svg?branch=fa-ir)](https://github.com/AminAskariX/MyIP/actions/workflows/ci.yml?query=branch%3Afa-ir)
+![Stack](https://img.shields.io/badge/Vue%203-Express%205-334155)
 
-![GitHub Repo stars](https://img.shields.io/github/stars/jason5ng32/MyIP)
-![GitHub forks](https://img.shields.io/github/forks/jason5ng32/myip)
-![Docker Pulls](https://img.shields.io/docker/pulls/jason5ng32/myip)
+[English README](README_EN.md) · [پروژه اصلی](https://github.com/jason5ng32/MyIP) · [راهنمای فارسی کار با ابزارها](MYIP_FA_GUIDE.md) · [تغییرات فارسی](MYIP_FA_CHANGELOG.md)
 
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fipcheck.ing&up_message=online&label=IPCheck.ing 'IPCheck.ing')](https://ipcheck.ing)
-![PWA](https://img.shields.io/badge/PWA-Supported-blue)
-
-![CodeQL](https://github.com/jason5ng32/MyIP/actions/workflows/github-code-scanning/codeql/badge.svg?branch=main)
-![Docker Build and Push](https://github.com/jason5ng32/MyIP/actions/workflows/docker-image.yml/badge.svg?branch=main)
-[![CI](https://github.com/jason5ng32/MyIP/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jason5ng32/MyIP/actions/workflows/ci.yml)
-
-[English](README.md) | [简体中文](README_ZH.md) | [繁體中文](README_ZH-TW.md) | [Русский](README_RU.md) | [Français](README_FR.md) | [Português (BR)](README_PT-BR.md) | [Shqip](README_SQ.md) | [ไทย](README_TH.md) | [हिन्दी](README_HI.md) | [Türkçe](README_TR.md) | [Español](README_ES.md) | [فارسی](README_FA.md)
-
-An open-source, all-in-one IP toolbox: IP lookup from multiple sources, connectivity tests, WebRTC & DNS-leak detection, speed test, MTR, censorship checks, Whois, and more — self-hostable with one Docker command.
-
-👉 Demo: [https://ipcheck.ing](https://ipcheck.ing)
-
-Feel free to bookmark the demo or deploy your own.
-
-[![Deploy with Docker](https://raw.githubusercontent.com/jason5ng32/MyIP/main/public/github/Docker.svg)](https://hub.docker.com/r/jason5ng32/myip)
+[![MyIP upstream banner](public/github/gh_banner.png)](https://github.com/jason5ng32/MyIP)
 
 </div>
 
-## 👀 Features
+## 👋 معرفی
 
-### 🪪 Your IP & Identity
+**MyIP** یک جعبه‌ابزار متن‌باز برای عیب‌یابی اتصال اینترنت، بررسی IP عمومی و تحلیل برخی نشانه‌های حریم خصوصی شبکه است. از بررسی دسترسی وب‌سایت‌ها تا آزمایش نشت DNS و WebRTC، بسیاری از ابزارهای رایج را در یک محیط گردآوری کرده است.
 
-* 🛜 **IP Cards**: Detects your IPv4 and IPv6 from multiple independent sources side by side — country, region, city, ASN, organization, and the IP's local time zone.
-* 🔍 **Query IP**: Looks up the same detailed information for any IP address you're curious about.
-* 📸 **Snapshot History**: Each time the homepage opens, saves the results of its tests — IP information, connectivity, WebRTC, DNS leak test, speed test — as a snapshot. Compare any two and read the differences line by line, like a code diff; name or pin the ones that matter — stored in your browser only.
-* 🖥️ **Browser Fingerprint**: Calculates your browser fingerprint in multiple ways and shows what makes you identifiable.
+نسخه فارسی، یک توسعه مستقل جامعه‌محور بر پایه پروژه [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP) است. هدف آن قابل‌فهم کردن اصطلاحات شبکه برای فارسی‌زبانان، بدون تغییر دادن منطق اصلی اندازه‌گیری یا نسبت دادن امکانات پروژه اصلی به فارسی‌ساز است.
 
-### 🕵️ Leaks & Privacy
+> [!NOTE]
+> **پوشش بسته اصلی فارسی:** ۱۱۷۸ از ۱۹۹۴ مقدار (۵۹٫۱٪)، شامل مقادیر ثابت فنی. چک‌لیست کامل امنیت و سیاست حریم خصوصی هنوز فایل فارسی کامل ندارند.
+>
+> این نسخه در مرحله **Beta** است: بخش‌های اصلی ترجمه شده‌اند؛ عبارت‌های ترجمه‌نشده به انگلیسی نمایش داده می‌شوند. راست‌چین اولیه در سطح سند فعال شده، ولی اصلاح و آزمون بصری همه اجزا، نمودارها و پنجره‌ها هنوز باقی است. این یک کلاینت VPN یا پراکسی نیست و هیچ تضمینی برای ناشناس‌ماندن ارائه نمی‌کند.
 
-* 🚥 **WebRTC Detection**: Reveals the IP address exposed during WebRTC connections — including whether your browser's privacy hardening is on.
-* 🛑 **DNS Leak Test**: Shows which DNS endpoints resolve your queries, to evaluate the risk of DNS leaks when using VPNs or proxies.
-* 🛡️ **Ad & Tracker Blocking Test**: Checks what your ad blocker, browser, DNS filter, VPN or router actually blocks — ad networks, analytics, social trackers, error monitoring, device-maker telemetry, tracking scripts and element hiding.
-* 📋 **Security Checklist**: A 258-item personal cybersecurity checklist across 12 areas, with progress saved in your browser.
+## 🚀 امکانات اصلی پروژه
 
-### 📡 Network Tests
+| ابزار | کاربرد |
+| --- | --- |
+| 🪪 اطلاعات IP | مقایسه IPv4 و IPv6 از چند منبع، ASN، ISP و موقعیت تقریبی |
+| 🔌 دسترسی شبکه | بررسی پاسخ‌دهی فهرستی از سرویس‌ها، از جمله فهرست ایران موجود در پروژه اصلی |
+| 🛡️ WebRTC و DNS | مشاهده نشانه‌های احتمالی نشت اطلاعات اتصال |
+| ⚡ تست سرعت | دانلود، آپلود، تأخیر و Jitter |
+| 🌍 پینگ جهانی و MTR | بررسی زمان رفت‌وبرگشت، مسیر و افت بسته‌ها |
+| 🔍 DNS و Whois | مقایسه پاسخ DNS و استعلام اطلاعات ثبت عمومی |
+| 🧭 وضعیت سرویس‌ها | تفکیک احتمالی اختلال سرویس از مشکل اتصال محلی |
+| 📸 مقایسه اتصال | ذخیره گزارش‌های محلی و مقایسه تغییر IP، DNS و کیفیت اتصال |
+| 🛡️ اعتبار IP | بررسی فهرست‌های مسدودی و تفسیر نشانه‌های سوءاستفاده |
+| 🧪 مسدودسازی تبلیغات | بررسی رفتار فیلترهای مرورگر و شبکه |
+| 📋 گزارش تشخیصی | خروجی قابل اشتراک با پیش‌نمایش و گزینه پنهان‌سازی بخش پایانی IP |
+| 🧰 ابزارهای پیشرفته | بررسی مرورگر، محاسبه IP و سایر ابزارهای upstream |
 
-* 🚦 **Connectivity Check**: Tests the reachability of up to 60 sites of your choice, with multi-round minimum-latency results — plus curated import lists, from country packs to AI, social, streaming, gaming, developer, and more. Based on the results, it signals whether global internet access is currently feasible for you.
-* 🚀 **Speed Test**: Measures your download, upload, and latency against edge networks.
-* ⏱️ **Global Latency Test**: Pings your target from probes all over the world — pick countries from all available Globalping probes, grouped by continent.
-* 🚉 **MTR Test**: Runs MTR from globally distributed probes to see the route packets actually take.
-* 🚧 **Censorship Check**: Shows where a website is blocked worldwide — and by what means.
-* 🚏 **Proxy Rule Test**: Verifies that your proxy software's rule configuration works the way you intended.
+برخی امکانات به سرویس‌های خارجی، کلید API یا ورود به حساب نیاز دارند؛ همه قابلیت‌های نسخه میزبانی‌شده رسمی الزاماً در نصب شخصی فعال نیستند.
 
-### 🔦 Lookup & Infrastructure
+## 🛠️ نصب و راه‌اندازی
 
-* 📟 **DNS Resolver**: Resolves a domain through multiple resolvers at once, grouped by country — an easy way to spot hijacking or contamination.
-* 📓 **Whois Search**: Performs Whois lookups for domain names, IP addresses, and AS numbers.
-* 🗄️ **MAC Lookup**: Identifies the vendor and details behind a physical address.
-* 🧮 **IP Calculator**: Subnet math, notation conversions and IPv6 interface details for any IP, prefix, range or list, computed locally.
-* 🧾 **Bulk IP Lookup**: Paste IP lists or raw server logs (Nginx, Apache, firewall, CDN…) to geolocate all their IPs at once.
-* 🛰️ **ASN Info & Upstream Topology**: Right on each IP card — AS details, historical announcements for the IP's prefix, and the upstream paths from its ASN to the Tier 1 backbone.
-* 🛂 **ASN Profile**: The full picture of any AS — registration with the raw Whois record, global rank and size, traffic and connection quality, where its IPv4 space is used, every announced prefix with its RPKI status, its upstreams, peers and customers, and the internet exchanges and data centers where it is present.
-* 📶 **Service Status**: Live availability of well-known services — Claude, OpenAI, GitHub, Cloudflare, and more — from their official status pages, with recent incidents.
+### پیش‌نیازها
 
-### ✨ Platform
+- Git برای دریافت سورس؛ برای اجرای نسخه ثبت‌شده فارسی نیازی به Python یا اسکریپت نصب ترجمه نیست.
+- Node.js 26 یا جدیدتر (مطابق `engines` در نسخه مبنا) و pnpm مطابق `packageManager` پروژه.
+- اینترنت برای نصب وابستگی‌ها و دریافت داده‌های لازم؛ Docker برای روش جایگزین.
 
-* 📤 **Shareable Reports**: Turn your test results into a diagnostic report — a read-only link with auto-expiry, AI-ready Markdown, or JSON.
-* ⌨️ **Curl API**: Get your IP from the terminal with a single `curl` command.
-* 🌍 **Earth Online**: A panel broadcasting global internet outage events as they happen.
-* 🌗 **Dark Mode**: Follows your system automatically, with a manual toggle.
-* 📲 **PWA**: Installable as an app on your phone and as a Chrome app on your desktop.
-* ⚡ **Keyboard Shortcuts**: Every function has one — press `?` to see the list.
-* 🔤 **Multiple Languages**: The UI ships in 6 languages, and adding yours takes one locale pack.
+### اجرای نسخه فارسی از سورس
 
-## 📕 How to Use
-
-### Using Docker
-
-One command and you're up:
+نسخه فارسی اکنون در شاخه `fa-ir` همین Fork قرار دارد. برای دریافت و اجرا:
 
 ```bash
-docker run -d -p 18966:18966 --name myip --restart always jason5ng32/myip:latest
-```
-
-Or click the "Deploy with Docker" button at the top of this page.
-
-### Deploying in a Node Environment
-
-Make sure you have Node.js installed, then clone the code:
-
-```bash
-git clone https://github.com/jason5ng32/MyIP.git
-```
-
-Install and build. This project uses pnpm — if you don't have it, install it first (npm ships with Node, so this command always works):
-
-```bash
-npm install -g pnpm
-pnpm install && pnpm run build
-```
-
-Run:
-
-```bash
+git clone --branch fa-ir --single-branch https://github.com/AminAskariX/MyIP.git
+cd MyIP
+npm install -g pnpm@12.18.0
+pnpm install --frozen-lockfile
+pnpm check
 pnpm start
 ```
 
-The program will run on port 18966.
+صفحه را در `http://localhost:18966/?hl=fa` باز کنید. همچنین می‌توانید از بخش تنظیمات، «فارسی» را انتخاب کنید. اگر با نسخه جدیدتری از پروژه کار می‌کنید، نسخه Node.js و pnpm را از `package.json` همان نسخه بررسی کنید.
 
-## ⚙️ Configuration
+### 🐳 اجرای Docker
 
-> [!IMPORTANT]
-> **MaxMind GeoLite2 credentials are required.** They power IP geolocation and ASN lookups — without them, the MaxMind source returns 503. They're free: → [MaxMind Setup](https://docs.ipcheck.ing/developer/getting-started/maxmind-setup)
-
-> [!WARNING]
-> **`ALLOWED_DOMAINS` is required on a real domain.** It's the hostname allowlist for the backend API — without it, every request from a non-localhost domain gets 403. → [Reverse Proxy & Domains](https://docs.ipcheck.ing/developer/getting-started/reverse-proxy-and-domains)
+برای داشتن ترجمه فارسی باید **تصویر Docker را از سورس تغییر‌یافته خودتان بسازید**؛ تصویر رسمی upstream لزوماً بسته فارسی را ندارد.
 
 ```bash
-docker run -d -p 18966:18966 \
-  -e MAXMIND_ACCOUNT_ID="YOUR_ACCOUNT_ID" \
-  -e MAXMIND_LICENSE_KEY="YOUR_LICENSE_KEY" \
-  -e DATASET_AUTO_UPDATE="true" \
-  -e ALLOWED_DOMAINS="your-domain.com" \
-  --name myip --restart always \
-  jason5ng32/myip:latest
+docker build -t myip-fa:beta .
+docker run -d --name myip-fa --restart unless-stopped -p 127.0.0.1:18966:18966 myip-fa:beta
 ```
 
-Everything else — optional API keys, security, logging, Sentry, the curl API domains — is documented in the [Environment Variables reference](https://docs.ipcheck.ing/developer/reference/environment-variables).
+برای توقف: `docker stop myip-fa`. برای استفاده روی دامنه واقعی، راهنمای Reverse Proxy و TLS پروژه اصلی را دنبال کنید و متغیر `ALLOWED_DOMAINS` را برای نام میزبان خود تنظیم کنید. اتصال محلی فوق عمداً فقط روی Loopback منتشر می‌شود.
 
-## 📖 Documentation
+### ⚙️ پیکربندی و کلیدها
 
-Full guides live in the MyIP Docs Center: **[docs.ipcheck.ing](https://docs.ipcheck.ing)**
-
-* [Developer Guide](https://docs.ipcheck.ing/developer) — deployment, configuration, architecture, and contributing
-* [Knowledge Base](https://docs.ipcheck.ing/knowledge-base) — how to use every tool, step-by-step network diagnosis, and networking concepts
-
-## 🤝 Contributing
-
-Contributions are welcome! We keep a curated set of beginner-friendly tasks — each with exact file paths, acceptance criteria, and tests that guide you to a green build:
-
-* 🏷️ [Good first issues](https://github.com/jason5ng32/MyIP/labels/good%20first%20issue) — add a DNS resolver from your country, add curated site lists, translate the README into your language, polish translations, and more
-* 🌐 [TRANSLATING.md](TRANSLATING.md) — bring the UI to your language: a locale pack plus one registry line, and a **partial translation is a welcome first PR**
-* 📄 [CONTRIBUTING.md](CONTRIBUTING.md) — setup, conventions, and how PRs flow (target the `dev` branch)
-
-## 👩🏻‍💻 Advanced Usage
-
-<details>
-<summary>Proxy rules for checking your real IP and your proxy IP at the same time</summary>
-
-If you're using a proxy for internet access, consider adding this rule to your proxy configuration (modify it according to your client). This setup lets you check both your real IP and the IP when using the proxy:
-
-```ini
-# IP Testing
-IP-CIDR,1.0.0.2/32,Proxy,no-resolve
-IP-CIDR6,2606:4700:4700::1111/128,Proxy,no-resolve
-DOMAIN,4.ipcheck.ing,DIRECT
-DOMAIN,6.ipcheck.ing,DIRECT
-# Rule Testing
-DOMAIN,ptest-1.ipcheck.ing,Proxy1
-DOMAIN,ptest-2.ipcheck.ing,Proxy2
-DOMAIN,ptest-3.ipcheck.ing,Proxy3
-DOMAIN,ptest-4.ipcheck.ing,Proxy4
-DOMAIN,ptest-5.ipcheck.ing,Proxy5
-DOMAIN,ptest-6.ipcheck.ing,Proxy6
-DOMAIN,ptest-7.ipcheck.ing,Proxy7
-DOMAIN,ptest-8.ipcheck.ing,Proxy8
-DOMAIN,ptest-9.ipcheck.ing,Proxy9
-DOMAIN,ptest-10.ipcheck.ing,Proxy10
-DOMAIN,ptest-11.ipcheck.ing,Proxy11
-DOMAIN,ptest-12.ipcheck.ing,Proxy12
-```
-
-</details>
-
-## 💖 Sponsors & Supporters
-
-MyIP is free and open source, but it runs on real servers, data sources and services. These companies help keep it that way, and they all make good products.
-
-**Sponsors**
-
-<a href="https://proxy-seller.com/?partner=4FEC1644D12240F4"><img src="https://res.ipcheck.ing/img/proxyseller_logo.png" alt="Proxy-Seller" height="60" /></a><br />
-↳ **<a href="https://proxy-seller.com/?partner=4FEC1644D12240F4">Proxy-Seller</a>** — offers private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies with HTTP(S) and SOCKS5 support, 47M+ residential IPs in 220+ locations, precise country/city/ISP targeting, 99.7% uptime, and 24/7 support. MyIP users can use promo code `CHECKINGIP15` to get 15% off.
-
-<a href="https://v.ps/?utm_source=ipcheck.ing&utm_medium=referral&utm_campaign=github_readme&utm_content=en"><img src="https://res.ipcheck.ing/img/vps_logo.png" alt="V.PS" height="60" /></a><br />
-↳ **<a href="https://v.ps/?utm_source=ipcheck.ing&utm_medium=referral&utm_campaign=github_readme&utm_content=en">V.PS</a>** — High-performance KVM VPS with global locations, fast connectivity, and IPv4 & IPv6 included.
-
-----
-
-**Supporters**
-
-Supporters provide MyIP with free services or credits for the tools and infrastructure the project relies on. Thank you for backing open source.
-
-| Supporter | What they do |
+| متغیر محیطی | توضیح |
 | --- | --- |
-| <a href="https://www.cloudflare.com/lp/project-alexandria/"><img src="https://res.ipcheck.ing/img/cf_logo2.png" alt="Cloudflare Project Alexandria" height="30" /></a> | <sub>Global network for CDN, security, DNS and serverless apps.</sub> |
-| <a href="https://osuosl.org/"><img src="https://res.ipcheck.ing/img/osl_logo.png" alt="OSU Open Source Lab" height="30" /></a> | <sub>A nonprofit organization at Oregon State University working for the advancement of open source technologies.</sub> |
-| <a href="https://www.sentry.io"><img src="https://res.ipcheck.ing/img/sentry_logo.png" alt="Sentry" height="30" /></a> | <sub>Application monitoring with error tracking, tracing and session replay.</sub> |
-| <a href="https://ipapi.is/?ref=myip"><img src="https://res.ipcheck.ing/img/ipapi_is_logo.png" alt="IPAPI.is" height="30" /></a> | <sub>IP intelligence API and databases for geolocation, ASN, VPN and abuse detection.</sub> |
-| <a href="https://www.ip2location.io"><img src="https://res.ipcheck.ing/img/ip2location_logo.png" alt="IP2Location.io" height="30" /></a> | <sub>IP geolocation API with proxy, VPN and hosting detection, plus domain WHOIS lookup.</sub> |
-| <a href="https://www.greptile.com/"><img src="https://res.ipcheck.ing/img/greptile_logo.png" alt="Greptile" height="30" /></a> | <sub>AI code review that understands your whole codebase.</sub> |
-| <a href="https://www.gitbook.com"><img src="https://res.ipcheck.ing/img/gitbook_logo.png" alt="GitBook" height="30" /></a> | <sub>Documentation platform for technical teams.</sub> |
-| <a href="https://www.1password.com"><img src="https://res.ipcheck.ing/img/1password_logo.png" alt="1Password" height="30" /></a> | <sub>Password manager and secrets management for people and teams.</sub> |
+| `MAXMIND_ACCOUNT_ID` | شناسه حساب GeoLite2 |
+| `MAXMIND_LICENSE_KEY` | کلید مجوز GeoLite2؛ محرمانه |
+| `DATASET_AUTO_UPDATE` | گزینه به‌روزرسانی خودکار مجموعه‌داده‌ها |
+| `ALLOWED_DOMAINS` | نام میزبان‌های مجاز API در استقرار عمومی |
 
-Interested in sponsoring MyIP? [Become a sponsor](https://github.com/sponsors/jason5ng32)
+طبق مستندات پروژه اصلی، نبود اعتبارنامه MaxMind سبب غیرفعال شدن منبع داده MaxMind (خطای 503) می‌شود. کلید واقعی را در فایل `.env` محلیِ محافظت‌شده یا سامانه مدیریت اسرار خود تنظیم کنید و هرگز به Git اضافه نکنید. برای Docker از تنظیم امن متغیرهای محیطی و راهنمای رسمی استفاده کنید.
 
-## 📄 License
+[راهنمای MaxMind](https://docs.ipcheck.ing/developer/getting-started/maxmind-setup) · [دامنه و Reverse Proxy](https://docs.ipcheck.ing/developer/getting-started/reverse-proxy-and-domains) · [متغیرهای محیطی](https://docs.ipcheck.ing/developer/reference/environment-variables)
 
-[AGPL-3.0](LICENSE) © Jason Ng
+## 📚 مرکز مستندات فارسی
+
+| سند | موضوع |
+| --- | --- |
+| [راهنمای استفاده](MYIP_FA_GUIDE.md) | تحلیل آزمون‌ها، عیب‌یابی، واژه‌نامه و حریم خصوصی |
+| [راهنمای مشارکت](CONTRIBUTING_FA.md) | ساختار کد، توسعه، تست و ارسال PR |
+| [راهنمای ترجمه](TRANSLATING_FA.md) | استاندارد ترجمه، fallback، RTL و اعتبارسنجی |
+| [راهنمای پشتیبانی](SUPPORT_FA.md) | گزارش باگ، سؤال و اطلاعات لازم |
+| [سیاست امنیت](SECURITY_FA.md) | گزارش محرمانه آسیب‌پذیری و دامنه پشتیبانی |
+| [تاریخچه تغییرات](MYIP_FA_CHANGELOG.md) | وضعیت نسخه و کارهای باقی‌مانده |
+
+مستندات فارسی جامعه‌محورند؛ [مرکز رسمی](https://docs.ipcheck.ing) و متن انگلیسی برای سیاست‌ها و جزئیات upstream مرجع هستند.
+
+## 🧩 ساختار توسعه فارسی
+
+| مسیر | مسئولیت |
+| --- | --- |
+| `frontend/locales/fa.json` | متن‌های فارسی؛ کلیدهای خالی به انگلیسی برمی‌گردند |
+| `common/locale-registry.js` | ثبت locale با کد `fa` و برچسب HTML `fa-IR` |
+| `frontend/locales/i18n.js` | تعیین جهت سند متناسب با زبان فعال |
+| `README.md` / `README_FA.md` | معرفی و نصب فارسی (نسخه‌های همسان) |
+| `MYIP_FA_GUIDE.md` | راهنمای خواندن نتایج و حریم خصوصی |
+| `MYIP_FA_CHANGELOG.md` | ثبت تغییرات و محدودیت‌های نسخه فارسی |
+
+## 🧪 کیفیت و مشارکت
+
+پیش از هر PR، `pnpm check` و `pnpm i18n-status --locale fa` را اجرا کنید. شناسه‌ها، نام پروتکل‌ها و placeholderهای مانند `{count}` را حفظ کنید؛ متن خالی بهتر از ترجمه نادرست است. تغییرات بصری را در حالت روشن/تیره و عرض‌های کوچک و بزرگ بررسی کنید.
+
+اگر قصد مشارکت در مخزن اصلی را دارید، ابتدا [CONTRIBUTING.md](CONTRIBUTING.md) و [TRANSLATING.md](TRANSLATING.md) را بخوانید؛ پروژه اصلی برای زبان‌های جدید سیاست پذیرش مبتنی بر تقاضا دارد. ترجمه README قابل پیشنهاد است، اما پذیرش بسته رابط فارسی یا RTL تضمین نشده است.
+
+## 🔐 حریم خصوصی و محدودیت نتایج
+
+IP، نام دامنه و داده‌های آزمون ممکن است برای تکمیل بررسی به سرویس‌های خارجی ارسال شوند. پیش از اشتراک گزارش یا تصویر، IP و اطلاعات حساس را بازبینی و در صورت نیاز پنهان کنید. این ابزار تشخیصی است؛ نتیجه یک آزمون، اثبات امنیت کامل یا قطعی بودن نشت نیست.
+
+## 🤝 قدردانی و حقوق نشر
+
+- **پروژه اصلی و اعتبار توسعه:** Jason Ng و مشارکت‌کنندگان [MyIP](https://github.com/jason5ng32/MyIP).
+- **فارسی‌سازی و توسعه نسخه فارسی:** م. امین عسکری | [AminAskariX.ir](https://aminaskarix.ir) · [GitHub](https://github.com/AminAskariX)
+- **مجوز:** همان [AGPL-3.0](LICENSE) پروژه اصلی؛ حقوق و اعلان‌های upstream محفوظ‌اند. در انتشار نسخه تغییر‌یافته، الزامات مجوز و دسترسی کاربران به سورس متناظر را رعایت کنید.
+
+<div align="center">
+
+**اگر این نسخه برای عیب‌یابی شبکه‌ات مفید بود، با گزارش باگ واقعی، پیشنهاد ترجمه یا مشارکت در توسعه به بهتر شدن آن کمک کن.**
+
+⭐ ستاره‌دادن به پروژه اصلی یا نسخه فارسی، کاملاً اختیاری و نشان قدردانی از کار متن‌باز است.
+
+</div>

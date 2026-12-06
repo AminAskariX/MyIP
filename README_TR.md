@@ -19,9 +19,9 @@
 ![Docker Build and Push](https://github.com/jason5ng32/MyIP/actions/workflows/docker-image.yml/badge.svg?branch=main)
 [![CI](https://github.com/jason5ng32/MyIP/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jason5ng32/MyIP/actions/workflows/ci.yml)
 
-[English](README.md) | [简体中文](README_ZH.md) | [繁體中文](README_ZH-TW.md) | [Русский](README_RU.md) | [Français](README_FR.md) | [Português (BR)](README_PT-BR.md) | [Shqip](README_SQ.md) | [ไทย](README_TH.md) | [हिन्दी](README_HI.md) | [Türkçe](README_TR.md) | [Español](README_ES.md)
+[English](README_EN.md) | [简体中文](README_ZH.md) | [繁體中文](README_ZH-TW.md) | [Русский](README_RU.md) | [Français](README_FR.md) | [Português (BR)](README_PT-BR.md) | [Shqip](README_SQ.md) | [ไทย](README_TH.md) | [हिन्दी](README_HI.md) | [Türkçe](README_TR.md) | [Español](README_ES.md) | [فارسی](README.md)
 
-> 🌐 Bu, topluluk tarafından hazırlanan bir çeviridir; esas metin İngilizce [README.md](README.md) dosyasıdır.
+> 🌐 Bu, topluluk tarafından hazırlanan bir çeviridir; esas metin İngilizce [README.md](README_EN.md) dosyasıdır.
 
 Açık kaynaklı, hepsi bir arada IP araç kutusu: birden fazla kaynaktan IP sorgulama, bağlantı testleri, WebRTC ve DNS sızıntısı tespiti, hız testi, MTR, sansür kontrolleri, Whois ve daha fazlası. Tek bir Docker komutuyla kendi sunucunuzda çalıştırabilirsiniz.
 
